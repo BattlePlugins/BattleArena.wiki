@@ -1,6 +1,14 @@
 Before being able to use any of the "Match Types" or "Events" they will need to be run in an "Arena"
 
-An **Arena** at it's most basic is just one spawn point, thought usually you will want two or more spawn points.
+An **Arena** at it's most basic is just one spawn point, though usually you will want two or more spawn points.
+
+## Super basic setup
+1. Stand at the location where you want the arena to be, first spawn location
+2. \create myArena 1+ 2+ (see below for explanation of what that means)
+3. Stand at the location you want the second spawn to be
+4. \arena alter myArena 2
+5. type \arena join
+6. have some one else type \arena join
 
 ## Creating Arenas
 **\create \<arena name> [team size] [# teams]**
@@ -28,3 +36,5 @@ If you want to change the arena from one type to another, like deathmatch to are
 Examples:
 */arena alter myArena type deathmatch
 
+### Add a wait room spawn location
+**/arena alter \<arena name> waitroom \<wait spawn #>**
