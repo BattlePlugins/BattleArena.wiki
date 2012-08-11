@@ -2,7 +2,7 @@ Match Commands
 
    * /arena enable
    * /arena info
-   * /arena setElo <player> <elo score>
+   * /arena setElo \<player> <elo score>
    * /arena create <arena name> [team size] [# teams]
    * /arena check
    * /arena info <arenaname>
