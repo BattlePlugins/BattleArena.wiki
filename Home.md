@@ -1,4 +1,3 @@
-Welcome to the BattleArena wiki!
 
 [[Player Commands|PlayerCommands]]
 
