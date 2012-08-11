@@ -1,4 +1,3 @@
-## Return to [[Home]] page
 Before being able to use any of the "Match Types" or "Events" they will need to be run in an "Arena"
 
 An **Arena** at it's most basic is just one spawn point, though usually you will want two or more spawn points.
@@ -39,3 +38,6 @@ Examples:
 
 ### Add a wait room spawn location
 **/arena alter \<arena name> waitroom \<wait spawn #>**
+
+
+## Return to [[Home]] page
