@@ -4,11 +4,11 @@ An **Arena** at it's most basic is just one spawn point, though usually you will
 
 ## Super basic setup
 1. Stand at the location where you want the arena to be, first spawn location
-2. \create myArena 1+ 2+ (see below for explanation of what that means)
+2. **\create myArena 1+ 2+** (see below for explanation of what that means)
 3. Stand at the location you want the second spawn to be
-4. \arena alter myArena 2
-5. type \arena join
-6. have some one else type \arena join
+4. **\arena alter myArena 2**
+5. type **\arena join**
+6. have some one else type **\arena join**
 
 ## Creating Arenas
 **\create \<arena name> [team size] [# teams]**
