@@ -1,5 +1,5 @@
 Welcome to the BattleArena wiki!
 
-[[PlayerCommands|Player Commands]]
+[[Player Commands|PlayerCommands]]
 
-[[AdminCommands|Admin Commands]]
+[[Admin Commands|AdminCommands]]
