@@ -6,6 +6,8 @@ Match and Event system for Minecraft
 
 [[Admin Commands|AdminCommands]]
 
+[[Tutorial|Tutorial]] 
+
 Matches vs Events
 Matches are some competition between 1+ teams of 1+ size.
 Examples: Arenas, skirmish, spleef
