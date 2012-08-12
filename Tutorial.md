@@ -4,16 +4,16 @@ An **Arena** at it's most basic is just one spawn point, though usually you will
 
 ## Super basic setup
 1. Stand at the location where you want the arena to be, first spawn location
-2. **\create myArena 1+ 2+** (see below for explanation of what that means)
+2. **\arena create myArena 1+ 2+** (see below for explanation of what that means)
 3. Stand at the location you want the second spawn to be
 4. **\arena alter myArena 2**
 5. type **\arena join**
 6. have some one else type **\arena join**
 
 ## Creating Arenas
-**\create \<arena name> [team size] [# teams]**
+**\arena create \<arena name> [team size] [# teams]**
 
-Example: \create myArena 1+ 2+
+Example: \arena create myArena 1+ 2+
 
 This will create an arena called "myArena" that has a spawn location where you are standing. To use this arena you will need two or more teams(or players if they are alone), and teams can be of size 1(solo) +(any size of team). If you wanted to make teams of 5 enter as a solo group(like a group entering a dungeon), you would do.
 
