@@ -3,11 +3,11 @@ Match Commands
 *   /arena leave 
 
 Event Commands
-*    /<event> join
-*    /<event> info
-*    /<event> leave
-*    /<event> result
-*    /<event> options 
+*    /\<event> join
+*    /\<event> info
+*    /\<event> leave
+*    /\<event> result
+*    /\<event> options 
 
 Team Commands
 *    /team info
