@@ -14,4 +14,4 @@ Team Commands
 *    /team decline
 *    /team disband
 *    /team join
-*    /team create <player 1> <player 2>...<player x> 
+*    /team create \<player 1> \<player 2>...\<player x> 
