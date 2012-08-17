@@ -8,6 +8,10 @@ Match and Event system for Minecraft
 
 [[Tutorial|Tutorial]] 
 
+[[Starting a tournament|Tourneys]] : Tournaments can be run on any match type.
+
+[[Starting Events|Events]] : Events include Free For All, Deathmatch,
+
 [[Setting up Permissions|Permissions]] 
 
 Matches vs Events
