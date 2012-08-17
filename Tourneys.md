@@ -10,7 +10,7 @@ If you want the tournament to start after a fixed amount of time. Do an auto of 
 Example: **/tourney auto rated 1 2+ arena**
 
 ## Opening a tournament
-**/tourney open rated \<team size> \<# of teams> \<match type>**
+**/tourney open rated \<team size> \<rated or unrated> \<# of teams> \<match type>**
 
 Example: **/tourney open rated 1 2+ arena**
 
