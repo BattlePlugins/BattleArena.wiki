@@ -17,6 +17,8 @@ classes:
             - speed:2
 </pre>
 
+All stages and transitions can have **any** of the 'options'.
+
 ## Match Stages
 A match is composed of 5 different stages.
 
@@ -35,10 +37,9 @@ During the match many different transitions can happen
 4. onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
 5. onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
 
-Any of these stages can have **any** of the 'options'.
 
 ## Valid options
-* valid options for everything but preReqs
+valid options for everything but preReqs (which has a special set of options)
 * clearInventory,
 * giveItems: needs a list under items
 * teleportIn
