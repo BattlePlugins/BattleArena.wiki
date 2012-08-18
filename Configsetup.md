@@ -26,8 +26,17 @@ A match is composed of 5 different stages.
 4. onVictory: One player or team is victorious
 5. onComplete: match finished
 
+## Match Transitions
+During the match many different transitions can happen
+1. onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
+2. onDeath: What happens when a player dies
+3. onJoin: player joining a match
+4. onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
+5. onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
+
+Any of these stages can have **any** of the 'options'.
+
 ## Valid options
-Any of these stages can have **any** of the options.
 * valid options for everything but preReqs
 * clearInventory,
 * giveItems: needs a list under items
@@ -48,3 +57,4 @@ Any of these stages can have **any** of the options.
 * storeItems/restoreItems : store/restore items
 
 
+to be completed later
