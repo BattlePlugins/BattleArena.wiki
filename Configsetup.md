@@ -28,6 +28,7 @@ A match is composed of 5 different stages.
 
 ## Match Transitions
 During the match many different transitions can happen
+
 1. onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
 2. onDeath: What happens when a player dies
 3. onJoin: player joining a match
