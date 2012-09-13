@@ -16,6 +16,7 @@ Match and Event system for Minecraft
 
 [[Setting up the Config.yml|ConfigSetup]] 
 
+
 Matches vs Events
 Matches are some competition between 1+ teams of 1+ size.
 Examples: Arenas, skirmish, spleef
@@ -23,3 +24,6 @@ Examples: Arenas, skirmish, spleef
 Events are 1+ Matches.
 Examples: Free for all, a bracketed tournament
 
+
+Pre 3.6.5 wiki
+[[Setting up the Config.yml|pre3.6.5]] 
