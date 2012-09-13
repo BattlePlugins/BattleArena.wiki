@@ -26,4 +26,4 @@ Examples: Free for all, a bracketed tournament
 
 
 Pre 3.6.5 wiki
-[[Setting up the Config.yml|pre3.6.5]] 
+[[OldWiki|pre3.6.5]] 
