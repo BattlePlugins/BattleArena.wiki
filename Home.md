@@ -25,5 +25,4 @@ Events are 1+ Matches.
 Examples: Free for all, a bracketed tournament
 
 
-Pre 3.6.5 wiki
-[[OldWiki|pre3.6.5]] 
+Pre 3.6.5: [[OldWiki|pre3.6.5]] 
