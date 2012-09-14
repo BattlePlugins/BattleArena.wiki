@@ -5,7 +5,7 @@ You can create arenas for any of the following matches/events.  '''arena, skirmi
 [[What are the different types|What are the different types]]
 
 == Creating an arena for another type ==
-# Choose which match type you are making an arena for. You can choose '''arena, skirmish, bg(battleground), col(colisseum)'''  In this tutorial we will use the command bg, to make a new battleground match arena.  By default a battleground match has 4 people fighting it out, so we should add at least 4 spawns.
+# Choose which match type you are making an arena for. You can choose '''arena, skirmish, bg(battleground), col(colisseum)'''  In this tutorial we will use the command '''bg''', to make a new battleground match arena.  By default a battleground match has 4 people fighting it out, so we should add at least 4 spawns.
 # Stand at the location where you want the arena to be, first spawn location
 # '''/bg create myBGArena''' (creates the arena "myBGArena" for a battleground match and sets 1st spawn).
 # Stand at the location you want the second spawn to be
