@@ -5,7 +5,7 @@ Tournaments can be started on any match type. Such as **arena,skirmish,col**, or
 ## Auto run a Tournament event: The simplest way to make a tournament happen
 It will announce instructions every minute until it starts, default 3 minutes.
 
-**/tourney auto \<match type>**
+**/tourney auto <match type>**
 
 Example: **/tourney auto arena**
 
