@@ -1,8 +1,11 @@
 Battle Arenas
-
-Match and Event system for Minecraft
-
+## First Steps
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
+
+[[Creating other matches|Tutorial]] : Creating other Match types.
+
+
+
 
 [[Starting a tournament|Tourneys]] : Tournaments can be run on any match type.
 
