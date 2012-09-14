@@ -8,6 +8,6 @@ BattleArena's comes with 4 different match types and 3 different events. You can
 
 
 ## Events:
-# FFA: last player/team left standing wins
-# deathmatch: 2 minute event where if you die you respawn.  Highest kills wins
-# tourney: Pick a match type and do a bracketed tournament of that type.  
+* FFA: last player/team left standing wins
+* deathmatch: 2 minute event where if you die you respawn.  Highest kills wins
+* tourney: Pick a match type and do a bracketed tournament of that type.  
