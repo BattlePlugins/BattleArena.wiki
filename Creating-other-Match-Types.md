@@ -1,10 +1,6 @@
-There are many different **"match types"** by default they are the following, but by changing the config you can make any match type any other, or change them to make your own.
+There are many different **"match types"** by default they are the following, but by changing the config you can make any match type any other, or change them to make your own. There are four match types included with BattleArena which you can modify in the config.  **arena, skirmish, bg(battleground), col(coliseum)**
 
-## Match Types:
-* Arena: You fight with what is given to you in the config. You can't bring items in or out.
-* Skirmish: You bring in what you want to fight with, you take out whatever you pick up.
-* Battleground: 1 minute match where the winner is the one with the highest kills after 1 minute.  4 teams of 1 player each compete.
-* Colliseum: 4 teams against each other, last man standing wins.
+[[What are the match types|What are the different types]]
 
 ## Creating an arena for another match type
 1. Choose which match type you are making an arena for. You can choose **arena, skirmish, bg(battleground), col(colisseum)**  In this tutorial we will use the command bg, to make a new battleground match arena.  By default a battleground match has 4 people fighting it out, so we should add at least 4 spawns.
