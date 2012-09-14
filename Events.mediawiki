@@ -5,35 +5,35 @@ Events are server wide events that can hold any number of players, such as Freef
 == Auto run an event ==
 The simplest way to make an event happen. Do it automatically, it will announce instructions every minute until it starts.
 
-'''/<event> auto'''
+'''/&lt;event> auto'''
 
 Example: '''/ffa auto'''
 
 == Opening an event ==
 If you want to open an event, but leave it open until you want to start. then open and start an event
-'''/<event> open'''
-'''/<event> start'''
+'''/&lt;event> open'''
+'''/&lt;event> start'''
 
 Example: 
 * '''/ffa open'''
 * '''/ffa start'''
 
 == Cancelling an event ==
-'''/<event> cancel'''
+'''/&lt;event> cancel'''
 
 == Declaring a winner of a match
 This is not a tournament option, but it's useful sometimes if something unexpected occurs
-'''/arena winner <player name>'''
+'''/arena winner &lt;player name>'''
 
 == Full commands, with all options ==
 Valid Options:
 * Rated, Unrated
-* teamSize=<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
-* nTeams=<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
+* teamSize=&lt;range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
+* nTeams=&lt;range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
 * silent : Dont announce event messages
-* time=<= seconds> : Example time=60, seconds till event starts (only used for '''auto''')
-* interval=<= seconds>: How often to announce this event is starting messages (only used for '''auto''')
-* arena=<arena>: Specify a specific arena to run this event in.
+* time=&lt;= seconds> : Example time=60, seconds till event starts (only used for '''auto''')
+* interval=&lt;= seconds>: How often to announce this event is starting messages (only used for '''auto''')
+* arena=&lt;arena>: Specify a specific arena to run this event in.
 
 Example: '''/ffa auto teamSize=1 nTeams=2+''' will run a free for all
 Example: '''/ffa auto teamSize=2 nTeams=2+''' will run a 2 team free for all.
