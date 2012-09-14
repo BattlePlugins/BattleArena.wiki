@@ -29,12 +29,12 @@ This is not a tournament option, but it's useful sometimes if something unexpect
 ## Full commands, with all options
 Valid Options:
 * Rated, Unrated
-* teamSize=<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
-* nTeams=<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
+* teamSize=\<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
+* nTeams=\<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
 * silent : Dont announce event messages
-* time=<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
-* interval=<# seconds>: How often to announce this event is starting messages (only used for **auto**)
-* arena=<arena>: Specify a specific arena to run this event in.
+* time=\<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
+* interval=\<# seconds>: How often to announce this event is starting messages (only used for **auto**)
+* arena=\<arena>: Specify a specific arena to run this event in.
 
 Example: **/ffa auto teamSize=1 nTeams=2+** will run a free for all
 Example: **/ffa auto teamSize=2 nTeams=2+** will run a 2 team free for all.
