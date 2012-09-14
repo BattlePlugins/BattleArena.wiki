@@ -5,13 +5,13 @@ Tournaments can be started on any match type. Such as '''arena,skirmish,col''', 
 == Auto run a Tournament event ==
 The simplest way to make a tournament happen. It will announce instructions every minute until it starts, default 3 minutes.
 
-'''/tourney auto <match type>'''
+'''/tourney auto &lt;match type>'''
 
 Example: '''/tourney auto arena'''
 
 == Running a tournament by yourself ==
 You will need to open and start the tournament
-* '''/tourney open <matchtype>'''
+* '''/tourney open &lt;matchtype>'''
 ''' '''Example: /tourney open skirmish
 * '''/tourney start'''
 
@@ -20,16 +20,16 @@ You will need to open and start the tournament
 
 == Declaring a winner of a match ==
 This is not a tournament option, but it's useful sometimes if something unexpected occurs
-* '''/arena winner <player name>'''
+* '''/arena winner &lt;player name>'''
 
 == Full commands, with all options ==
 Valid Options:
 * Rated, Unrated
-* teamSize=<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
-* nTeams=<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
+* teamSize=&lt;range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
+* nTeams=&lt;range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
 * silent : Dont announce event messages
-* time=<# seconds> : Example time=60, seconds till event starts (only used for '''auto''')
-* interval=<# seconds>: How often to announce this event is starting messages (only used for '''auto''')
+* time=&lt;# seconds> : Example time=60, seconds till event starts (only used for '''auto''')
+* interval=&lt;# seconds>: How often to announce this event is starting messages (only used for '''auto''')
 
 Examples: 
 * '''/tourney auto arena teamSize=1 ''' will run a tourney with team size 1
