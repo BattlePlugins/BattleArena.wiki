@@ -1,4 +1,4 @@
-# Battle Arenas
+## Battle Arenas Wiki
 ## First Steps
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
 
