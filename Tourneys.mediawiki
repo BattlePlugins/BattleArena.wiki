@@ -1,0 +1,39 @@
+= Tournaments =
+
+Tournaments can be started on any match type. Such as '''arena,skirmish,col''', or if you have them downloaded, Paintball and Spleef '''pb, spleef'''(can be found on bukkit).
+
+== Auto run a Tournament event ==
+The simplest way to make a tournament happen. It will announce instructions every minute until it starts, default 3 minutes.
+
+'''/tourney auto <match type>'''
+
+Example: '''/tourney auto arena'''
+
+== Running a tournament by yourself ==
+You will need to open and start the tournament
+* '''/tourney open <matchtype>'''
+''' '''Example: /tourney open skirmish
+* '''/tourney start'''
+
+== Cancelling the tournament ==
+'''/tourney cancel'''
+
+== Declaring a winner of a match ==
+This is not a tournament option, but it's useful sometimes if something unexpected occurs
+* '''/arena winner <player name>'''
+
+== Full commands, with all options ==
+Valid Options:
+* Rated, Unrated
+* teamSize=<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
+* nTeams=<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
+* silent : Dont announce event messages
+* time=<# seconds> : Example time=60, seconds till event starts (only used for '''auto''')
+* interval=<# seconds>: How often to announce this event is starting messages (only used for '''auto''')
+
+Examples: 
+* '''/tourney auto arena teamSize=1 ''' will run a tourney with team size 1
+* '''/tourney auto arena teamSize=2 ''' will run a tourney with teams of 2 players
+
+== Return to Index ==
+[[Home]]
