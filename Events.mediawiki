@@ -10,7 +10,7 @@ The simplest way to make an event happen. Do it automatically, it will announce 
 Example: '''/ffa auto'''
 
 == Opening an event ==
-If you want to open an event, but leave it open until you want to start. then open and start an event
+If you want to control when it opens and starts, use the commands
 * '''/&lt;event> open'''
 * '''/&lt;event> start'''
 
