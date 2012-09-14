@@ -5,7 +5,7 @@ Events are server wide events that can hold any number of players, such as Freef
 == Auto run an event ==
 The simplest way to make an event happen. Do it automatically, it will announce instructions every minute until it starts.
 
-'''/&lt;event> auto'''
+* '''/&lt;event> auto'''
 
 Example: '''/ffa auto'''
 
