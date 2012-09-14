@@ -1,6 +1,6 @@
 Creating an arena for the match type '''arena'''.
 
-== Basic Setup ==
+== Creating your first Arena ==
 # Stand at the location where you want the arena to be, first spawn location
 # '''/arena create myArena''' (creates the arena "myArena" and sets 1st spawn).
 # Stand at the location you want the second spawn to be
@@ -10,6 +10,15 @@ Creating an arena for the match type '''arena'''.
 # have some one else type '''/arena join'''
 
 After this you will both be entered into the arena match where the last man standing wins.
+
+== Creating more arenas ==
+Follow the same steps as before, but use a different arena name.  for this one lets assume its in a tundra biome and call it "icy".  
+# Stand at the location where you want "icy" to be
+# '''/arena create icy''' (creates the arena "icy" and sets 1st spawn).
+# Stand at the location you want the second spawn to be
+# '''/arena alter myArena 2''' (creates the second spawn for "icy")
+
+Once this is done, you will now have two Arenas.  One named "myArena" and one named "icy".  Players will cycle through these two arenas. You can continue adding more arenas as long as they have a different name.
 
 == Return to Index ==
 [[Home]]
