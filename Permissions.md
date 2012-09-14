@@ -16,6 +16,6 @@ examples:
 * **arena.dm.join**
 
 ## Admins
-Permission to create,delete, etc 
+Permission to create,delete, etc.  You can either be **op** or have the following
 
 perm: **arena.admin**
