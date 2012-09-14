@@ -12,7 +12,7 @@ Example: '''/tourney auto arena'''
 == Running a tournament by yourself ==
 You will need to open and start the tournament
 * '''/tourney open &lt;matchtype>'''
-''' '''Example: /tourney open skirmish
+** Example: '''/tourney open skirmish'''
 * '''/tourney start'''
 
 == Cancelling the tournament ==
