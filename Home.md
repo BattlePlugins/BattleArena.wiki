@@ -10,7 +10,7 @@ Battle Arenas
 ## Starting Events
 Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
 
-[[Starting Other Events|Events]] : Events include Free For All, Deathmatch,
+[[Starting Events|Events]] : Events include Free For All, Deathmatch,
 
 [[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
 
