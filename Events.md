@@ -35,7 +35,6 @@ Valid Options:
 * time=<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
 * interval=<# seconds>: How often to announce this event is starting messages (only used for **auto**)
 * arena=<arena>: Specify a specific arena to run this event in.
-**/\<event> auto [rated or unrated] \<team size> \<# of teams> [amount of time before start (in minutes)]**
 
 Example: **/ffa auto teamSize=1 nTeams=2+** will run a free for all
 Example: **/ffa auto teamSize=2 nTeams=2+** will run a 2 team free for all.
