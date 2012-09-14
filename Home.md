@@ -2,7 +2,7 @@ Battle Arenas
 
 Match and Event system for Minecraft
 
-[[Tutorial|Tutorial]] 
+[[Basic Tutorial|Tutorial]] 
 
 [[Starting a tournament|Tourneys]] : Tournaments can be run on any match type.
 
