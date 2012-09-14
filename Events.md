@@ -41,7 +41,5 @@ Example: **/ffa auto teamSize=2 nTeams=2+** will run a 2 team free for all.
 Example: **/ffa auto teamSize=1+ nTeams=2** will run a competition between 2 teams. Last team with players alive wins.
 
 
-
-
-
+## Return to [[Home]] page
 
