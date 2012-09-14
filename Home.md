@@ -2,15 +2,15 @@ Battle Arenas
 
 Match and Event system for Minecraft
 
-[[Player Commands|PlayerCommands]]
-
-[[Admin Commands|AdminCommands]]
-
 [[Tutorial|Tutorial]] 
 
 [[Starting a tournament|Tourneys]] : Tournaments can be run on any match type.
 
 [[Starting Events|Events]] : Events include Free For All, Deathmatch,
+
+[[Player Commands|PlayerCommands]]
+
+[[Admin Commands|AdminCommands]]
 
 [[Setting up Permissions|Permissions]] 
 
