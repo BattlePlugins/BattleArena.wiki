@@ -11,8 +11,8 @@ Example: '''/ffa auto'''
 
 == Opening an event ==
 If you want to open an event, but leave it open until you want to start. then open and start an event
-'''/&lt;event> open'''
-'''/&lt;event> start'''
+* '''/&lt;event> open'''
+* '''/&lt;event> start'''
 
 Example: 
 * '''/ffa open'''
