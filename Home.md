@@ -4,6 +4,8 @@ Battle Arenas
 
 [[Creating arenas for other match types|Creating other Match Types]] : Creating other Match types.
 
+## What are the different matches and events
+[[What are the different types|What are the different types]]
 
 ## Starting Events
 Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
