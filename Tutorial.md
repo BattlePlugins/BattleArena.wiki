@@ -4,7 +4,7 @@ An **Arena** at it's most basic is just one spawn point, though usually you will
 
 ## Super basic setup
 1. Stand at the location where you want the arena to be, first spawn location
-2. **/arena create myArena** (creates the arena and sets 1st spawn)
+2. **/arena create myArena** (creates the arena "myArena" and sets 1st spawn).
 3. Stand at the location you want the second spawn to be
 4. **/arena alter myArena 2** (creates the second spawn)
 5. Give your players the correct permission to join an arena. permission is **arena.arena.join**
