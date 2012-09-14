@@ -2,14 +2,17 @@ Battle Arenas
 ## First Steps
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
 
-[[Creating other matches|CreateMatches]] : Creating other Match types.
+[[Creating arenas for other match types|CreateMatches]] : Creating other Match types.
 
 
+## Starting Events
+Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
 
+[[Starting Other Events|Events]] : Events include Free For All, Deathmatch,
 
-[[Starting a tournament|Tourneys]] : Tournaments can be run on any match type.
+[[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
 
-[[Starting Events|Events]] : Events include Free For All, Deathmatch,
+## Setup and commands
 
 [[Player Commands|PlayerCommands]]
 
@@ -18,14 +21,6 @@ Battle Arenas
 [[Setting up Permissions|Permissions]] 
 
 [[Setting up the Config.yml|ConfigSetup]] 
-
-
-Matches vs Events
-Matches are some competition between 1+ teams of 1+ size.
-Examples: Arenas, skirmish, spleef
-
-Events are 1+ Matches.
-Examples: Free for all, a bracketed tournament
 
 
 Pre 3.6.5: [[OldWiki|pre3.6.5]] 
