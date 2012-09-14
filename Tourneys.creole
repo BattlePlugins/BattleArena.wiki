@@ -30,7 +30,8 @@ Valid Options:
 * time=<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
 * interval=<# seconds>: How often to announce this event is starting messages (only used for **auto**)
 
-Example: **/tourney auto arena teamSize=1 ** will run a tourney with team size 1
-Example: **/tourney auto arena teamSize=2 ** will run a tourney with teams of 2 players
+Examples: 
+* **/tourney auto arena teamSize=1 ** will run a tourney with team size 1
+* **/tourney auto arena teamSize=2 ** will run a tourney with teams of 2 players
 
 ## Return to [[Home]] page
