@@ -1,0 +1,15 @@
+Creating an arena for the match type '''arena'''.
+
+== Basic Setup ==
+# Stand at the location where you want the arena to be, first spawn location
+# '''/arena create myArena''' (creates the arena "myArena" and sets 1st spawn).
+# Stand at the location you want the second spawn to be
+# '''/arena alter myArena 2''' (creates the second spawn for "myArena")
+# Give your players the correct permission to join an arena. permission is '''arena.arena.join'''
+# type '''/arena join'''
+# have some one else type '''/arena join'''
+
+After this you will both be entered into the arena match where the last man standing wins.
+
+== Return to Index ==
+[[Home]]
