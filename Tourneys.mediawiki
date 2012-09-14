@@ -32,8 +32,9 @@ Valid Options:
 * interval=&lt;# seconds>: How often to announce this event is starting messages (only used for '''auto''')
 
 Examples: 
-* '''/tourney auto arena teamSize=1 ''' will run a tourney with team size 1
+* '''/tourney auto arena unrated teamSize=1 ''' will run an unrated tourney with team size 1
 * '''/tourney auto arena teamSize=2 ''' will run a tourney with teams of 2 players
+* '''/tourney auto arena time=60 interval=20 ''' will run a tourney in one minute with announcements every 20 seconds to join
 
 == Return to Index ==
 [[Home]]
