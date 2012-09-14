@@ -11,6 +11,6 @@ An **Arena** at it's most basic is just one spawn point, though usually you will
 6. type **/arena join**
 7. have some one else type **/arena join**
 
-
+After this you will both be entered into the arena match where the last man standing wins.
 
 ## Return to [[Home]] page
