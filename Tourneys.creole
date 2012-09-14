@@ -24,11 +24,11 @@ This is not a tournament option, but it's useful sometimes if something unexpect
 ## Full commands, with all options
 Valid Options:
 * Rated, Unrated
-* teamSize=\<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
-* nTeams=\<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
+* teamSize=<range>: Example teamSize=1+ ( 1 or more players per team ): Example teamSize=2 (2 players per team)
+* nTeams=<range>: Example nTeams=2 (2 teams competing), Example nTeams=2+ (2 or more teams, useful for tournaments)
 * silent : Dont announce event messages
-* time=\<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
-* interval=\<# seconds>: How often to announce this event is starting messages (only used for **auto**)
+* time=<# seconds> : Example time=60, seconds till event starts (only used for **auto**)
+* interval=<# seconds>: How often to announce this event is starting messages (only used for **auto**)
 
 Example: **/tourney auto arena teamSize=1 ** will run a tourney with team size 1
 Example: **/tourney auto arena teamSize=2 ** will run a tourney with teams of 2 players
