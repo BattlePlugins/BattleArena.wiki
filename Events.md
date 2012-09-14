@@ -19,7 +19,7 @@ Example: **/ffa open**
 This should be run after you open an event.  Or if you want to make the auto event start immediately
 **/\<event> start**
 
-## Cancelling a tournament
+## Cancelling an event
 **/\<event> cancel**
 
 ## Declaring a winner of a match
