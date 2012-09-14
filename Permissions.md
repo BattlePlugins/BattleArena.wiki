@@ -1,7 +1,5 @@
 # Setting up Permissions
 
-\<event>: a match type/event. Examples: **arena,skirmish,ffa,dm,col,bg,tourney**
-
 ## If you don't have a permissions plugin
 You can use this as a starting point for your server. Copy this [permissions.yml(http://pastebin.com/DVZiERpj) into your servers permission.yml.
 
