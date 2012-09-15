@@ -15,6 +15,8 @@ Events include Free For All, Deathmatch, Tournament.
 
 [[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
 
+[[Scheduling Events|Scheduling Events]] : How to schedule events to be run continuously.
+
 ## Adding wait rooms
 [[Wait room tutorial|Adding wait Rooms]]
 
