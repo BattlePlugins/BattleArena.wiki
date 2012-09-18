@@ -19,5 +19,5 @@ Same commands, but you should create a team first
 * create a team '''/team create &lt;player 1>... &lt;player x>'''
 * '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>''' Duel 1 or multiple people as normal
 
-== Return to Index ==
+== Return to Wiki ==
 [[Home]]
