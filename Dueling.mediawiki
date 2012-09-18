@@ -2,7 +2,7 @@
 
 === Challenging a player or players ===
 Choose a match type, like '''skirmish,arena,bg,spleef'''
-* '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>
+* '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>'''
 
 Examples:
 * '''/arena duel alkarin_v''' : Challenge alkarin_v to an arena duel
