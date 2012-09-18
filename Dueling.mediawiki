@@ -2,7 +2,7 @@
 
 === Challenging a player or players ===
 Choose a match type, like '''skirmish,arena,bg,spleef'''
-* '''/<matchtype> duel <player 1>...<player x>
+* '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>
 
 Examples:
 * '''/arena duel alkarin_v''' : Challenge alkarin_v to an arena duel
@@ -16,5 +16,5 @@ Examples:
 * '''/arena rescind''' : take back the duel challenge
 
 == Fighting Team vs Team duels ==
-* create a team '''/team create <player 1>... <player x>'''
-* '''/<matchtype> duel <player 1>...<player x>''' Duel 1 or multiple people as normal
+* create a team '''/team create &lt;player 1>... &lt;player x>'''
+* '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>''' Duel 1 or multiple people as normal
