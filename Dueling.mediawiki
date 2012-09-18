@@ -1,6 +1,4 @@
-== Dueling ==
-
-=== Challenging a player or players ===
+== Challenging a player or players ==
 Choose a match type, like '''skirmish,arena,bg,spleef'''
 * '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>'''
 
@@ -8,11 +6,11 @@ Examples:
 * '''/arena duel alkarin_v''' : Challenge alkarin_v to an arena duel
 * '''/spleef duel alkarin_v lducks''' : Challenge both alkarin_v and lDucks to a spleef duel. (chances are you will lose, I'm horrible but he is very good)
 
-=== Accepting/ Rejecting Duels ===
+== Accepting/ Rejecting Duels ==
 * '''/arena reject''' : You are rejecting the duel challenge
 * '''/arena accept''' : Accept the duel challenge
 
-=== Oops I don't want to duel ===
+== Oops I don't want to duel ==
 * '''/arena rescind''' : take back the duel challenge
 
 == Fighting Team vs Team duels ==
