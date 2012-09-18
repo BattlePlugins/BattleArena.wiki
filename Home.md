@@ -7,6 +7,9 @@
 ## What are the different matches and events
 [[What are the different types|What are the different types]]
 
+## Dueling other players/teams
+[[Dueling|Dueling]]
+
 ## Running Events
 Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
 Events include Free For All, Deathmatch, Tournament.
@@ -17,11 +20,16 @@ Events include Free For All, Deathmatch, Tournament.
 
 [[Scheduling Events|Scheduling Events]] : How to schedule events to be run continuously.
 
-## Adding wait rooms
+## Altering arenas
+### Adding wait rooms
 [[Wait room tutorial|Adding wait Rooms]]
 
-## Adding mob and item spawns
+### Adding mob and item spawns
 [[Spawning mobs/items|SpawningMobsAndItems]]
+
+### Adding worldguard regions
+[[Adding WorldGuard Regions|WorldGuardRegions]]
+
 ## Setup and commands
 
 [[Player Commands|PlayerCommands]]
