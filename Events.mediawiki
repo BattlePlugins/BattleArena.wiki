@@ -1,6 +1,8 @@
 = Events =
 
 Events are server wide events that can hold any number of players, such as FreeforAlls and DeathMatches '''ffa,dm'''. Or if you have them downloaded, Paintball and Spleef events '''epb, espleef'''(can be found on bukkit)
+== Creating arenas for events ==
+See [[Creating arenas for other Match types and Events]]
 
 == Auto run an event ==
 The simplest way to make an event happen. Do it automatically, it will announce instructions every minute until it starts.
