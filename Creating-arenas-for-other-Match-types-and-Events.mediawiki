@@ -5,7 +5,7 @@ You can create arenas for any of the following matches/events.  '''arena, skirmi
 [[What are the different types|What are the different types]]
 
 == Creating an arena for another type ==
-# Choose which match type you are making an arena for. You can choose '''arena, skirmish, bg(battleground), col(colisseum)'''  In this tutorial we will use the command '''bg''', to make a new battleground match arena.  By default a battleground match has 4 people fighting it out, so we should add at least 4 spawns.
+# Choose which match type you are making an arena for. You can choose '''arena, skirmish, bg(battleground), col(colisseum),ffa, dm'''  In this tutorial we will use the command '''bg''', to make a new battleground match arena.  By default a battleground match has 4 people fighting it out, so we should add at least 4 spawns.
 # Stand at the location where you want the arena to be, first spawn location
 # '''/bg create myBGArena''' (creates the arena "myBGArena" for a battleground match and sets 1st spawn).
 # Stand at the location you want the second spawn to be
@@ -17,6 +17,16 @@ You can create arenas for any of the following matches/events.  '''arena, skirmi
 # have three other people type '''/bg join'''
 
 After this all players will be transported in where the person with the most kills at the end of 1 minute wins.
+
+== FFA example ==
+# A free for all usually has many players fighting it out, so you might want to add a lot of spawn points
+# Stand at the location where you want the arena to be, first spawn location
+# '''/ffa create myFFA''' (creates the arena "myFFA" for a ffa and sets 1st spawn).
+# Stand at the location you want the second spawn to be
+# '''/ffa alter myFFA 2''' (creates the second spawn for "myFFA")
+# '''/ffa alter myFFA 3''' (creates the third spawn for "myFFA")
+# Keep creating as many spawn points as you want'''/ffa alter myFFA <number>''' (creates the number'th spawn for "myFFA")
+# Give your players the correct permission to join an arena. permission is '''arena.ffa.join'''
 
 == Return to Index ==
 [[Home]]
