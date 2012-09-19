@@ -25,7 +25,7 @@ After this all players will be transported in where the person with the most kil
 # Stand at the location you want the second spawn to be
 # '''/ffa alter myFFA 2''' (creates the second spawn for "myFFA")
 # '''/ffa alter myFFA 3''' (creates the third spawn for "myFFA")
-# Keep creating as many spawn points as you want'''/ffa alter myFFA <number>''' (creates the number'th spawn for "myFFA")
+# Keep creating as many spawn points as you want '''/ffa alter myFFA &lt;number>''' (creates the number'th spawn for "myFFA")
 # Give your players the correct permission to join an arena. permission is '''arena.ffa.join'''
 
 == Return to Index ==
