@@ -1,0 +1,27 @@
+== General Questions ==
+
+=== where it says Player1[0] ,how do I make it so they start of with 1200 rating? ===
+See How do I enable player ranking, and /arena top.
+
+{{anchor|ranking}}
+=== How do I enable player ranking, and /arena top ===
+You will need BattleTracker. http://dev.bukkit.org/server-mods/battletracker/|BattleTracker
+
+=== Matches/Events ===
+
+== Config Questions ==
+=== How do you make a arena were people bring their own equipment? ===
+you take out the option '''clearInventory''' from both these stages, '''preReqs''' and '''onComplete'''
+Complete example with players bringing their own equipment
+<pre>
+### Skirmish 
+skirmish:
+    enabled: true
+    prefix: "&b[Skirmish]&e"
+    preReqs:
+        options: []
+    onStart:
+        options: [teleportIn, pvpOn]
+    onComplete:
+        options: [teleportOut]
+</pre>
