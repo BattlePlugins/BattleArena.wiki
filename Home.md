@@ -40,6 +40,9 @@ Events include Free For All, Deathmatch, Tournament.
 
 [[Setting up the Config.yml|ConfigSetup]] 
 
+## Frequently Asked Question 
+
+[[FAQ|FAQ]]
 
 ***
 
