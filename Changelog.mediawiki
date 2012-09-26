@@ -9,7 +9,7 @@ Example using skirmish match
 
 == 3.6.7 ==
 === Fixes ===
-* === Fixes === for creative mode switching bug that I introduced in == 3.6.6
+* Fixes for creative mode switching bug that I introduced in == 3.6.6
 * Fix for matches/events using HighestKills where kills/deaths wasnt tracking properly.
 
 === New Features ===
@@ -21,7 +21,7 @@ Example using skirmish match
 == 3.6.6.7 ==
 === Fixes ===
 * added new command for event scheduling /bas startNext: to start the next event in the list
-* If a player does /<match> join and there is no 1v1 made it will try and put them in a larger arena, like 3v== 3.
+* If a player does /<match> join and there is no 1v1 made it will try and put them in a larger arena, like 3v3.
 * Took extra steps to remove WorldGuard dependency (it shouldnt be needed)
 
 === New Features ===
@@ -42,7 +42,7 @@ Example using skirmish match
 
 == 3.6.5.2 ==
 === Fixes ===
-* === Fixes === for mob/item spawning
+* Fixes for mob/item spawning
 * Fix for gamemodes and item storing for events with Waitrooms
 
 === New Features ===:
@@ -50,8 +50,8 @@ Example using skirmish match
 
 == 3.6.5 ==
 === Fixes ===
-* Minor message === Fixes ===
-* === Fixes === for matches and tournaments when I introduced a bug in == 3.6.4.
+* Minor message Fixes
+* Fixes for matches and tournaments when I introduced a bug in == 3.6.4.
 
 === New Features ===: 
 * Option for force joining all players on the server for events
