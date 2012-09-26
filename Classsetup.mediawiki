@@ -1,4 +1,3 @@
-= Classes =
 == Creating new classes ==
 Just add another class underneath '''classes:''' inside of the '''classes.yml''' in the BattleArena folder.
 
