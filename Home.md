@@ -35,8 +35,8 @@ Events include Free For All, Deathmatch, Tournament.
 [[Setting up Permissions|Permissions]] 
 ### Config setup
 [[Setting up the Config.yml|ConfigSetup]] 
-### Class sign setup (allows choosing classes)
-[[Class Signs|ClassSigns]]
+### Class setup (allows choosing classes)
+[[Class Setup|ClassSetup]]
 
 ## Commands
 ### Player Commands
