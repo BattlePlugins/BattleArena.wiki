@@ -10,9 +10,6 @@
 ## Dueling other players/teams
 [[Dueling|Dueling]]
 
-## Setting up class signs for choosing classes
-[[Class Signs|ClassSigns]]
-
 ## Running Events
 Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
 Events include Free For All, Deathmatch, Tournament.
@@ -33,15 +30,20 @@ Events include Free For All, Deathmatch, Tournament.
 ### Adding worldguard regions
 [[Adding WorldGuard Regions|WorldGuardRegions]]
 
-## Setup and commands
+## Setup
+### Permissions setup
+[[Setting up Permissions|Permissions]] 
+### Config setup
+[[Setting up the Config.yml|ConfigSetup]] 
+### Class sign setup (allows choosing classes)
+[[Class Signs|ClassSigns]]
 
+## Commands
+### Player Commands
 [[Player Commands|PlayerCommands]]
 
+### Admin Commands
 [[Admin Commands|AdminCommands]]
-
-[[Setting up Permissions|Permissions]] 
-
-[[Setting up the Config.yml|ConfigSetup]] 
 
 ## Frequently Asked Question 
 
