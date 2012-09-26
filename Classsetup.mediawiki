@@ -30,3 +30,27 @@ This should create a sign with
 # '''* Gladiator'''
 
 Only players inside a match will be able to use this sign.
+
+== Giving people default classes inside of a match/event ==
+Chooses which stage/transition they should get the class in, onSpawn is usually a good place.  Then put in the field '''giveClass''' underneath '''options:'''.
+=== Example ===
+<pre>
+    onSpawn:
+        options: []
+        giveClass:
+            default: gladiator
+</pre>
+== Giving different teams different classes ==
+Say you wanted team1 to be all gladiators, team2 to be all archers, and any other team to be monks.
+under '''giveClass'''. put '''team1: gladiator''', '''team2: archer''', and '''default: monk'''
+=== Example ===
+<pre>
+    onSpawn:
+        options: []
+        giveClass:
+            team1: gladiator
+            team2: archer
+            default: monk
+</pre>
+
+ 
