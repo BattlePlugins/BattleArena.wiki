@@ -11,7 +11,8 @@ You can challenge a player specify options. Currently only make
 Examples:
 * '''/spleef duel alkarin_v lducks money 200''' : Challenge both alkarin_v and lDucks to a spleef duel. Each person will pay 200 at the start, winning team splits the pot.
 ==== Current Options ====
-* money <amount> : also works with whatever your currency is called if you have Vault
+* money &lt;amount> : also works with whatever your currency is called if you have Vault
+* YourCurrencyName &lt;amount> : if you have Vault
 
 == Accepting/ Rejecting Duels ==
 * '''/arena reject''' : You are rejecting the duel challenge
