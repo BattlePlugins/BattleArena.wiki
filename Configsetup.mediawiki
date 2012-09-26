@@ -1,64 +1,45 @@
-= config.yml =
-The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
+== Commands and Tutorial ==
+=== Adding a worldGuard region to your arena ===
+* '''/arena alter &lt;arena name> addregion'''
 
-
-All stages and transitions can have '''any''' of the 'options'.
-
-== Match Stages ==
-A match is composed of 5 different stages.
-
-# onOpen: For events this happens when you open the event. For matches when players get matched from the queue.
-# onPrestart: time between onOpen and onStart.
-# onStart: Match starts
-# onVictory: One player or team is victorious
-# onComplete: match finished
-
-== Match Transitions ==
-During the match many different transitions can happen
-
-# onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
-# onDeath: What happens when a player dies
-# onJoin: player joining a match
-# onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
-# onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
-
-
-== Valid options ==
-valid options for everything but preReqs (which has a special set of options)
-* clearInventory,
-* giveItems: needs a list under items
-* teleportIn
-* teleportOut
-* pvpon or pvpoff
-* health=<health amount>
-* hunger=<hunger amount>
-* money=<money to give>
-* experience=<exp to give>
-* teamPvpOn : if not specified defaults to off
-* respawn: 
-* enchants: needs a list of enchants under enchants
-* deEnchant: get rid of all potion effects on player
-* disguiseAll=<name>: disguise all players with the given value
-* undisguise: undisguise players
-* storeExperience/restoreExperience: store/restore Experience 
-* storeItems/restoreItems : store/restore items
-
-= classes.yml =
-== Setting up classes ==
-Just add another class underneath '''classes:'''.
-
-items and enchant sections are both optional. 
+=== Adding different options to your arena ===
+* Open up your config.yml
+* Add in the worldguard options to any stages you would like them in
 
 Example:
-<pre>
-classes:
-    myNewClassName:
-        items:
-            - diamond_chest: 1
-            - diamond_sword: sharp:2 knockback:1 1
-            - bread: 3
-        enchants:
-            - speed:2
-</pre>
+Say you want to make it so that items on the floor are cleared when a match is complete.  While they are fighting you want to make them not be able to run away.  Let's edit the skirmish to make this happen.
 
-and something
+This is what the config looks like before
+<pre>
+### Skirmish 
+skirmish:
+    enabled: true
+    type: versus
+    onStart:
+        options: [teleportIn, pvpOn]
+    onComplete:
+        options: [teleportOut]
+    winner:
+        options: [health=20, hunger=20]
+ </pre>
+After changing, adding in '''wgNoLeave''' and '''wgClearRegion'''
+<pre>
+### Skirmish 
+skirmish:
+    enabled: true
+    type: versus
+    onStart:
+        options: [teleportIn, pvpOn, wgNoLeave]
+    onComplete:
+        options: [teleportOut, wgClearRegion]
+    winner:
+        options: [health=20, hunger=20]
+ </pre>
+
+=== Valid Options ===
+More options will be added as requested
+* wgClearRegion : clears the region of any items
+* wgNoLeave : players in the arena can't leave the region
+
+== Return to Wiki ==
+[[Home]]
