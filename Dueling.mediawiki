@@ -1,5 +1,4 @@
-== Commands ==
-=== Challenging a player or players ===
+== Challenging a player or players ==
 Choose a match type, like '''skirmish,arena,bg,spleef'''
 * '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>'''
 
@@ -7,17 +6,24 @@ Examples:
 * '''/arena duel alkarin_v''' : Challenge alkarin_v to an arena duel
 * '''/spleef duel alkarin_v lducks''' : Challenge both alkarin_v and lDucks to a spleef duel. (chances are you will lose, I'm horrible but he is very good)
 
-=== Accepting/ Rejecting Duels ===
+=== Challenging with options ===
+You can challenge a player specify options. Currently only make
+Examples:
+* '''/spleef duel alkarin_v lducks money 200''' : Challenge both alkarin_v and lDucks to a spleef duel. Each person will pay 200 at the start, winning team splits the pot.
+==== Current Options ====
+* money <amount> : also works with whatever your currency is called if you have Vault
+
+== Accepting/ Rejecting Duels ==
 * '''/arena reject''' : You are rejecting the duel challenge
 * '''/arena accept''' : Accept the duel challenge
 
-=== Oops I don't want to duel ===
+== Oops I don't want to duel ==
 * '''/arena rescind''' : take back the duel challenge
 
-=== Fighting Team vs Team duels ===
+== Fighting Team vs Team duels ==
 Same commands, but you should create a team first
 * create a team '''/team create &lt;player 1>... &lt;player x>'''
 * '''/&lt;matchtype> duel &lt;player 1>...&lt;player x>''' Duel 1 or multiple people as normal
 
-== Return to Wiki ==
+= Return to Wiki =
 [[Home]]
