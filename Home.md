@@ -11,7 +11,7 @@
 [[Dueling|Dueling]]
 
 ## Setting up class signs for choosing classes
-[[Class Signs|Class SIgns]]
+[[Class Signs|ClassSigns]]
 
 ## Running Events
 Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
