@@ -1,0 +1,33 @@
+= Classes =
+== Creating new classes ==
+Just add another class underneath '''classes:''' inside of the '''classes.yml''' in the BattleArena folder.
+
+items and enchant sections are both optional. 
+
+=== Example ===
+<pre>
+classes:
+    myNewClassName:
+        items:
+            - diamond_chest: 1
+            - diamond_sword: sharp:2 knockback:1 1
+            - bread: 3
+        enchants:
+            - speed:2
+</pre>
+
+== Default Classes ==
+* Gladiator
+* Archer
+* Monk
+
+== Adding a Class Sign ==
+Add a sign with the first line as the name of the class.
+
+Example:
+# line1: '''Gladiator'''
+
+This should create a sign with
+# '''* Gladiator'''
+
+Only players inside a match will be able to use this sign.
