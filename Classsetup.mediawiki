@@ -32,7 +32,7 @@ This should create a sign with
 Only players inside a match will be able to use this sign.
 
 == Giving people default classes inside of a match/event ==
-Chooses which stage/transition they should get the class in, onSpawn is usually a good place.  Then put in the field '''giveClass''' underneath '''options:'''.
+Chooses which stage/transition they should get the class in, onSpawn is usually a good place.  Then put in the field '''giveClass''' underneath '''options:''' inside of the '''config.yml''' in the BattleArena folder.
 === Example ===
 <pre>
     onSpawn:
