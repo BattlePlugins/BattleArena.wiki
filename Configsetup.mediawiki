@@ -48,7 +48,8 @@ valid options for everything but preReqs (which has a special set of options)
 Just add another class underneath '''classes:'''.
 
 items and enchant sections are both optional. 
-Example
+Example:
+
 <pre>
 classes:
     myNewClassName:
