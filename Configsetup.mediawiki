@@ -1,21 +1,6 @@
-= Default config =
+= config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
-== Setting up classes ==
-Just add another class underneath '''classes:'''.
-
-items and enchant sections are both optional. 
-Example
-<pre>
-classes:
-    myNewClassName:
-        items:
-            - diamond_chest: 1
-            - diamond_sword: sharp:2 knockback:1 1
-            - bread: 3
-        enchants:
-            - speed:2
-</pre>
 
 All stages and transitions can have '''any''' of the 'options'.
 
@@ -58,5 +43,21 @@ valid options for everything but preReqs (which has a special set of options)
 * storeExperience/restoreExperience: store/restore Experience 
 * storeItems/restoreItems : store/restore items
 
+= classes.yml =
+== Setting up classes ==
+Just add another class underneath '''classes:'''.
 
-to be completed later
+items and enchant sections are both optional. 
+Example
+<pre>
+classes:
+    myNewClassName:
+        items:
+            - diamond_chest: 1
+            - diamond_sword: sharp:2 knockback:1 1
+            - bread: 3
+        enchants:
+            - speed:2
+</pre>
+
+
