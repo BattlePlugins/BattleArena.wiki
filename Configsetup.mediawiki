@@ -1,8 +1,8 @@
-# Default config
+= Default config =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
-## Setting up classes
-Just add another class underneath **classes:**.
+== Setting up classes ==
+Just add another class underneath '''classes:'''.
 
 items and enchant sections are both optional. 
 Example
@@ -17,28 +17,28 @@ classes:
             - speed:2
 </pre>
 
-All stages and transitions can have **any** of the 'options'.
+All stages and transitions can have '''any''' of the 'options'.
 
-## Match Stages
+== Match Stages ==
 A match is composed of 5 different stages.
 
-1. onOpen: For events this happens when you open the event. For matches when players get matched from the queue.
-2. onPrestart: time between onOpen and onStart.
-3. onStart: Match starts
-4. onVictory: One player or team is victorious
-5. onComplete: match finished
+# onOpen: For events this happens when you open the event. For matches when players get matched from the queue.
+# onPrestart: time between onOpen and onStart.
+# onStart: Match starts
+# onVictory: One player or team is victorious
+# onComplete: match finished
 
-## Match Transitions
+== Match Transitions ==
 During the match many different transitions can happen
 
-1. onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
-2. onDeath: What happens when a player dies
-3. onJoin: player joining a match
-4. onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
-5. onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
+# onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
+# onDeath: What happens when a player dies
+# onJoin: player joining a match
+# onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
+# onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
 
 
-## Valid options
+== Valid options ==
 valid options for everything but preReqs (which has a special set of options)
 * clearInventory,
 * giveItems: needs a list under items
