@@ -1,11 +1,6 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
-== Clearing Inventory on Death ==
-<pre>
-
-</pre>
-
 == Adding a price to join ==
 * add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 Example:
@@ -15,7 +10,7 @@ Example:
 </pre>
 
 == Giving money for winning/losing ==
-* add the option '''money=&lt;amount>''' into the '''winner:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
+* add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 * To give money to the losers, do the same but in the section '''losers:'''
 Example:
 <pre>
@@ -25,6 +20,27 @@ Example:
         options: [money=5]
 </pre>
 
+== Clearing Inventory on Death ==
+* add the option '''clearInventory''' into the '''onDeath:''' config section.  Create the section '''onDeath:''' if it doesn't exist.
+Example:
+<pre>
+    onDeath:
+        options: [clearInventory]
+</pre>
+
+== Respawning on Death ==
+* add the option '''respawn''' or '''randomRespawn''' into the '''onDeath:''' config section.  Create the section '''onDeath:''' if it doesn't exist.
+Example:
+<pre>
+    onDeath:
+        options: [randomRespawn]
+</pre>
+* You will also need to add/change the '''victoryCondition''' to '''HighestKills'''
+Example:
+<pre>
+battleground:
+    victoryCondition: highestKills
+</pre>
 
 = classes.yml =
 == Setting up classes ==
