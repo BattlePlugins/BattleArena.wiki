@@ -1,6 +1,36 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
+== Clearing Inventory on Death ==
+<pre>
+
+</pre>
+
+== Adding a price to join ==
+* add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
+Example:
+<pre>
+    preReqs:
+        options: [money=100]
+</pre>
+
+== Giving money for winning/losing ==
+* add the option '''money=&lt;amount>''' into the '''winner:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
+* To give money to the losers, do the same but in the section '''losers:'''
+Example:
+<pre>
+    winner:
+        options: [money=100]
+    losers:
+        options: [money=5]
+</pre>
+
+
+= classes.yml =
+== Setting up classes ==
+See [[ClassSetup]]
+
+= Stages and Transitions =
 
 All stages and transitions can have '''any''' of the 'options'.
 
@@ -22,7 +52,6 @@ During the match many different transitions can happen
 # onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
 # onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
 
-
 == Valid options ==
 valid options for everything but preReqs (which has a special set of options)
 * clearInventory,
@@ -42,7 +71,3 @@ valid options for everything but preReqs (which has a special set of options)
 * undisguise: undisguise players
 * storeExperience/restoreExperience: store/restore Experience 
 * storeItems/restoreItems : store/restore items
-
-= classes.yml =
-== Setting up classes ==
-See [[ClassSetup]]
