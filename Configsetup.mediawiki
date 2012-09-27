@@ -75,15 +75,15 @@ valid options for everything but preReqs (which has a special set of options)
 * teleportIn
 * teleportOut
 * pvpon or pvpoff
-* health=<health amount>
-* hunger=<hunger amount>
-* money=<money to give>
-* experience=<exp to give>
+* health=&lt;health amount>
+* hunger=&lt;hunger amount>
+* money=&lt;money to give>
+* experience=&lt;exp to give>
 * teamPvpOn : if not specified defaults to off
 * respawn: 
 * enchants: needs a list of enchants under enchants
 * deEnchant: get rid of all potion effects on player
-* disguiseAll=<name>: disguise all players with the given value
+* disguiseAll=&lt;name>: disguise all players with the given value
 * undisguise: undisguise players
 * storeExperience/restoreExperience: store/restore Experience 
 * storeItems/restoreItems : store/restore items
