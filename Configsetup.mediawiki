@@ -1,6 +1,22 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
+== Changing the number of teams ==
+* add the option '''nTeams:''' with the amount of teams to the base match/event type config
+Example:
+<pre>
+skirmish:
+    nTeams: 2
+</pre>
+
+== Changing the number of team size ==
+* add the option '''teamSize:''' with the team size to the base match/event type config
+Example:
+<pre>
+skirmish:
+    teamSize: 4
+</pre>
+
 == Adding a price to join ==
 * add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 Example:
