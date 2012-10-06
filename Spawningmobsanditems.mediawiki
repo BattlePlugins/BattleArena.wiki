@@ -6,5 +6,5 @@ To add a spawn for an item or mob do the following. use the command ArenaAlter (
 Example
 # '''/aa addSpawn wolf 1''' : add a wolf to your location. Index # 1
 # '''/aa addSpawn wolf 2''' : add 2nd wolf to your location. Index # 2
-# '''/aa addSpawn diamond_sword 3''' : add 2nd wolf to your location. Index # 3
+# '''/aa addSpawn diamond_sword 3''' : add a diamond sword to your location. Index # 3
 
