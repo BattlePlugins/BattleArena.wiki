@@ -25,7 +25,7 @@ This allows players to click on a sign and receive a class. This only works for 
 
 To create a class sign simply add a sign with the first line as the name of the class.
 
-Example:
+=== Example ===
 # line1: '''Gladiator'''
 
 This should create a sign with
