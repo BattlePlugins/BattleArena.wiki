@@ -21,7 +21,9 @@ classes:
 * Monk
 
 == Adding a Class Sign ==
-Add a sign with the first line as the name of the class.
+This allows players to click on a sign and receive a class. This only works for players inside an arena so there is no fear of players getting classes in the world.
+
+To create a class sign simply add a sign with the first line as the name of the class.
 
 Example:
 # line1: '''Gladiator'''
