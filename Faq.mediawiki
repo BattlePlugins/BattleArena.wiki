@@ -11,7 +11,7 @@ You will need BattleTracker. http://dev.bukkit.org/server-mods/battletracker/|Ba
 
 == Config Questions ==
 === How do you change the number of players in a match ===
-Check out the following [[Configsetup]]
+Check out the Config setup help [[Configsetup#wiki-Changing_the_number_of_teams]]
 
 === How do you make a arena were people bring their own equipment? ===
 you take out the option '''clearInventory''' from both these stages, '''preReqs''' and '''onComplete'''
