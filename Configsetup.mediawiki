@@ -51,7 +51,7 @@ Example:
     onDeath:
         options: [randomRespawn]
 </pre>
-* You will also need to add/change the '''victoryCondition''' to '''HighestKills'''
+* You will also need to add/change the '''victoryCondition''' to '''HighestKills''' (otherwise it defaults to the last person alive wins).
 Example:
 <pre>
 battleground:
