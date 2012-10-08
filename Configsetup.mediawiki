@@ -17,6 +17,15 @@ skirmish:
     teamSize: 4
 </pre>
 
+== Changing the length of a match ==
+* add the option '''matchTime: <x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
+Example:
+<pre>
+skirmish:
+    matchTime: 240 ## <- match will now last 240 seconds
+</pre>
+
+
 == Adding a price to join ==
 * add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 Example:
