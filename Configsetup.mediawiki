@@ -18,7 +18,7 @@ skirmish:
 </pre>
 
 == Changing the length of a match ==
-* add the option '''matchTime: <x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
+* add the option '''matchTime: &lt;x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
 Example:
 <pre>
 skirmish:
