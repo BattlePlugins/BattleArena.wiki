@@ -1,7 +1,32 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
-== Changing the number of teams ==
+== Message Options ==
+
+=== Changing who gets announcements ===
+If you want to change the announcement settings for '''all''' matches/events then change the options found inside of '''defaultOptions:'''
+Example:
+<pre>
+defaultOptions:
+    announcements:
+        onPreStart: [ dontannounce ]  
+        onStart: [ dontannounce ]  
+        onVictory:  [ dontannounce ] 
+</pre>
+
+If you just want to change the announcement settings for one particular match type. then add the lines to the match type you want.
+Example using skirmish
+<pre>
+skirmish:
+    announcements:
+        onPreStart: [ dontannounce ]  
+        onStart: [ dontannounce ]  
+        onVictory:  [ dontannounce ] 
+</pre>
+
+
+== Team Options ==
+=== Changing the number of teams ===
 * add the option '''nTeams:''' with the amount of teams to the base match/event type config
 Example:
 <pre>
@@ -9,7 +34,7 @@ skirmish:
     nTeams: 2
 </pre>
 
-== Changing the number of team size ==
+=== Changing the number of team size ===
 * add the option '''teamSize:''' with the team size to the base match/event type config
 Example:
 <pre>
@@ -17,7 +42,8 @@ skirmish:
     teamSize: 4
 </pre>
 
-== Changing the length of a match ==
+== Match Options ==
+=== Changing the length of a match ===
 * add the option '''matchTime: &lt;x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
 Example:
 <pre>
@@ -25,8 +51,7 @@ skirmish:
     matchTime: 240 ## <- match will now last 240 seconds
 </pre>
 
-
-== Adding a price to join ==
+=== Adding a price to join ===
 * add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 Example:
 <pre>
@@ -34,7 +59,7 @@ Example:
         options: [money=100]
 </pre>
 
-== Giving money for winning/losing ==
+=== Giving money for winning/losing ===
 * add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
 * To give money to the losers, do the same but in the section '''losers:'''
 Example:
@@ -45,7 +70,7 @@ Example:
         options: [money=5]
 </pre>
 
-== Clearing Inventory on Death ==
+=== Clearing Inventory on Death ===
 * add the option '''clearInventory''' into the '''onDeath:''' config section.  Create the section '''onDeath:''' if it doesn't exist.
 Example:
 <pre>
@@ -53,7 +78,7 @@ Example:
         options: [clearInventory]
 </pre>
 
-== Respawning on Death ==
+=== Respawning on Death ===
 * add the option '''respawn''' or '''randomRespawn''' into the '''onDeath:''' config section.  Create the section '''onDeath:''' if it doesn't exist.
 Example:
 <pre>
@@ -68,14 +93,14 @@ battleground:
 </pre>
 
 = classes.yml =
-== Setting up classes ==
+=== Setting up classes ===
 See [[ClassSetup]]
 
 = Stages and Transitions =
 
 All stages and transitions can have '''any''' of the 'options'.
 
-== Match Stages ==
+=== Match Stages ===
 A match is composed of 5 different stages.
 
 # onOpen: For events this happens when you open the event. For matches when players get matched from the queue.
@@ -84,7 +109,7 @@ A match is composed of 5 different stages.
 # onVictory: One player or team is victorious
 # onComplete: match finished
 
-== Match Transitions ==
+=== Match Transitions ===
 During the match many different transitions can happen
 
 # onSpawn: Happens on teleport or on player Respawn ( if respawn is set within onDeath)
@@ -93,7 +118,7 @@ During the match many different transitions can happen
 # onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
 # onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
 
-== Valid options ==
+=== Valid options ===
 valid options for everything but preReqs (which has a special set of options)
 * clearInventory,
 * giveItems: needs a list under items
