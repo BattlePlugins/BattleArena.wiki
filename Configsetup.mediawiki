@@ -34,7 +34,7 @@ skirmish:
     nTeams: 2
 </pre>
 
-=== Changing the number of team size ===
+=== Changing the number of players on each team ===
 * add the option '''teamSize:''' with the team size to the base match/event type config
 Example:
 <pre>
