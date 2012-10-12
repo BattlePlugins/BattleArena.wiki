@@ -92,6 +92,26 @@ battleground:
     victoryCondition: highestKills
 </pre>
 
+=== Limit arena joining to same world ===
+Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
+
+Example:
+<pre>
+battleground:
+    preReqs:
+        options: [sameWorld]
+</pre>
+
+=== Limit arena joining to within a certain distance of an arena ===
+Add the config option '''withinDistance=&lt;distance>''' to the preReqs: section (add it if it doesn't exit). Distance is based off of distance to spawn points.
+
+Example:
+<pre>
+battleground:
+    preReqs:
+        options: [withinDistance=30] # limit joining to players within 30 blocks of the arena 
+</pre>
+
 = classes.yml =
 === Setting up classes ===
 See [[ClassSetup]]
