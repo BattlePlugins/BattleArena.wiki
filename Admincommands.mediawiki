@@ -1,0 +1,69 @@
+
+== Match Commands ==
+* /arena enable
+* /arena info
+* /arena setElo &lt;player> &lt;elo score>
+* /arena create &lt;arena name> [team size] [# teams]
+* /arena check
+* /arena info &lt;arenaname>
+* /arena resetElo
+* /arena winner &lt;player>
+* /arena verify
+* /arena leave
+* /arena join
+* /arena status &lt;arena or player>
+* /arena delete &lt;arena name>
+* /arena cancel &lt;arenaname or player>
+* /arena disable 
+
+== Event Commands ==
+
+*    /&lt;event> leave
+*    /&lt;event> verify
+*    /&lt;event> setElo &lt;player> &lt;elo score>
+*    /&lt;event> result
+*    /&lt;event> join
+*    /&lt;event> options
+*    /&lt;event> status &lt;arena or player>
+*    /&lt;event> cancel
+*    /&lt;event> enable
+*    /&lt;event> start
+*    /&lt;event> delete &lt;arena name>
+*    /&lt;event> status
+*    /&lt;event> cancel &lt;arenaname or player>
+*    /&lt;event> info &lt;arenaname>
+*    /&lt;event> disable
+*    /&lt;event> check
+*    /&lt;event> winner &lt;player>
+*    /&lt;event> info
+*    /&lt;event> resetElo
+*    /&lt;event> create &lt;arena name> [team size] [# teams] 
+
+== Team Commands ==
+*   /team info
+*   /team decline
+*   /team disband
+*   /team join
+*   /team create &lt;player 1> &lt;player 2>...&lt;player x>
+*   /team delete
+*   /team list
+*   /team listDetailed
+*   /team info &lt;player> 
+
+== Debug Commands ==
+
+*   /battleArenaDebug enableDebugging &lt;code section> &lt;on off>
+*   /battleArenaDebug giveTeam &lt;player> &lt;team index>
+*   /battleArenaDebug addKill &lt;player>
+*   /battleArenaDebug giveHelm &lt;item>
+*   /battleArenaDebug showspawns &lt;arena>
+*   /battleArenaDebug showListeners
+*   /battleArenaDebug giveTeam &lt;team index> 
+
+=== Listing a players saved inventories ===
+* /bad listInv &lt;player>
+* /bad listInv &lt;player> &lt;index>
+
+=== Restoring a players inventory from a saved inventory ===
+First do /bad listInv to find which inventory index you wantto restore
+* /bad restoreInv &lt;player> &lt;index>
