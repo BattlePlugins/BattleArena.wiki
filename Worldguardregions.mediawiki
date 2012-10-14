@@ -1,5 +1,6 @@
 == Commands and Tutorial ==
 === Adding a worldGuard region to your arena ===
+* First, use your //wand to select an area, then
 * '''/arena alter &lt;arena name> addregion'''
 
 === Adding different options to your arena ===
