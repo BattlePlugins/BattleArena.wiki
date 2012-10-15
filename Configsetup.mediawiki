@@ -1,5 +1,11 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
+Once you change a config option you will need to reload the config.  
+* '''/arena reload'''
+
+Or if you are changing the config of one of the plugins that uses BattleArena(like CTF, Spleef, or Paintball), reload the appropriate Config.
+Spleef Example:
+* '''/spleef reload'''
 
 == Message Options ==
 
