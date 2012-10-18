@@ -1,7 +1,7 @@
 = Scheduling Events =
 command is battleArenaScheduler shorthand **/bas**
 
-* '''/bas add /&lt;commands that you would normally type to start an event>'''
+* '''/bas add &lt;commands that you would normally type to start an event>'''
 
 Examples: 
 * '''/bas add tourney auto skirmish'''
