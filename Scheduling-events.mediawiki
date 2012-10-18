@@ -12,7 +12,7 @@ This will run the scheduled events in order. Starting when the previous finishes
 * '''/bas start''' 
 
 == Deleting Events ==
-* '''/bas delete <number>'''
+* '''/bas delete &lt;number>'''
 
 == Stopping the events ==
 * '''/bas stop'''
