@@ -44,6 +44,8 @@ skirmish:
     onStart:
         options: [teleportIn, pvpOn, blockBreakOff, woolTeams]
 </pre>
+
+* Additionally, using '''alwaysWoolTeams''' will force everyone to receive a wool head even if teams are 1v1.
 === Changing the number of teams ===
 * add the option '''nTeams:''' with the amount of teams to the base match/event type config
 Example:
