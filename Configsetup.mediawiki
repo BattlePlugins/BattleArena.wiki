@@ -42,7 +42,7 @@ Example:
 skirmish:
     enabled: true
     onStart:
-        options: [teleportIn, pvpOn, blockBreakOff, '''woolTeams''']
+        options: [teleportIn, pvpOn, blockBreakOff, woolTeams]
 </pre>
 === Changing the number of teams ===
 * add the option '''nTeams:''' with the amount of teams to the base match/event type config
