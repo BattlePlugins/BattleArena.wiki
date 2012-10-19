@@ -1,7 +1,7 @@
 = config.yml =
 The current default [[config.yml|https://github.com/alkarinv/BattleArena/blob/master/default_files/config.yml]]
 
-=== Reloading the config ===
+== Reloading the config ==
 Once you change a config option you will need to reload the config.  
 * '''/arena reload'''
 
@@ -34,6 +34,16 @@ skirmish:
 
 
 == Team Options ==
+=== Giving Teams Wool Heads ===
+* add the option '''woolTeams''' in the option area where you want players to start having wool heads (usually when they first get teleported into the arena, the option '''teleportIn''')
+Example:
+<pre>
+### Skirmish 
+skirmish:
+    enabled: true
+    onStart:
+        options: [teleportIn, pvpOn, blockBreakOff, '''woolTeams''']
+</pre>
 === Changing the number of teams ===
 * add the option '''nTeams:''' with the amount of teams to the base match/event type config
 Example:
