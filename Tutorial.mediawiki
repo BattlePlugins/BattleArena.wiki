@@ -1,4 +1,6 @@
-Creating an arena for the match type '''arena'''.
+These are the steps that will lead you through creating your first arena.  These steps will lead you through making one for the match type '''arena''', but you can also use it to create arenas for different types, like battleground(bg).
+
+To make an arena you must, 1) Choose a name that you want your arena to be called, 2) Create it and set up at least one spawn point (though you will probably want 2)
 
 == Creating your first Arena ==
 # Stand at the location where you want the arena to be, first spawn location
