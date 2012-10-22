@@ -80,7 +80,7 @@ Example:
 </pre>
 
 === Giving money for winning/losing ===
-* add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
+* add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''winner:''' if it doesn't exist.
 * To give money to the losers, do the same but in the section '''losers:'''
 Example:
 <pre>
@@ -88,6 +88,22 @@ Example:
         options: [money=100]
     losers:
         options: [money=5]
+</pre>
+
+=== Giving items for winning/losing ===
+* add the option '''giveItems''' into the '''winner:''' config section.  Create the section '''winner:''' if it doesn't exist.  After that you will need to list out your items: in a list below the options (see below example) 
+* To give money to the losers, do the same but in the section '''losers:'''
+Example:
+<pre>
+    winner:
+        options: [giveItems]
+        items:
+          - diamond: 1
+          - gold_ingot: 1
+    losers:
+        options: [giveItems]
+        items:
+          - fish: 1
 </pre>
 
 === Clearing Inventory on Death ===
