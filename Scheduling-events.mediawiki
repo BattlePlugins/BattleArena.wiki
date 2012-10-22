@@ -5,6 +5,7 @@ command is battleArenaScheduler shorthand **/bas**
 
 Examples: 
 * '''/bas add tourney auto skirmish'''
+* '''/bas add ffa auto'''
 * '''/bas add ffa auto teamSize=1+ nTeams=2'''
 
 == Running the scheduled events ==
