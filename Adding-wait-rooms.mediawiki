@@ -1,5 +1,5 @@
 Many people like to have waitrooms for their events. To add a waitroom to an event you need to do the following.
-# Edit the config.yml and add in the option '''teleportWaitRoom''' to whatever stage you want (usually onJoin)
+# Edit the config.yml and add in the option '''teleportWaitRoom''' to whatever stage you want (usually onJoin or onPreStart)
 # Add at least one waitroom to the arenas for that type. 
 
 == Walkthrough Example ==
@@ -10,3 +10,31 @@ Lets assume that you want to change the FreeForAll to use a waiting room.
 # Now we need to add '''teleportIn''' to either '''onPrestart''' or '''onStart'''
 # Reload the config, using '''/arena reload'''
 # Add a waitroom to your ffa arena.  '''/ffa alter waitroom 1'''
+
+Example:
+<pre>
+### FFA Event
+freeForAll:
+    preReqs:
+        options: [clearInventory]
+    onJoin:
+        options: [teleportWaitRoom, woolTeams]
+    onOpen:
+        options: [pvpOff]
+    onPrestart:
+        options: [pvpOff, giveItems, deEnchant]
+        items: # ignored if options doesnt have "giveItems"
+            - iron_sword: 1
+            - bow: 1
+            - tnt: 3
+            - arrow: 32
+            - leather_helm: 1
+            - leather_chest: 1
+            - leather_leggings: 1
+            - leather_boot: 1
+            - bread: 5
+    onStart:
+        options: [teleportIn, pvpOn]
+    onComplete:
+        options: [teleportOut, clearInventory, deEnchant, undisguise]
+</pre>
