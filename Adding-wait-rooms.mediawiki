@@ -1,5 +1,5 @@
 Many people like to have waitrooms for their events. To add a waitroom to an event you need to do the following.
-# Edit the config.yml and add in the option '''teleportWaitRoom''' to whatever stage you want (usually onJoin or onPreStart)
+# Edit the config.yml and add in the option '''teleportWaitRoom''' to whatever stage you want (usually '''onJoin''' or '''onPreStart''').  If you are making the waitroom for a Match like skirmish or paintball, you probably want it in '''onPreStart'''.
 # Add at least one waitroom to the arenas for that type. 
 
 == Walkthrough Example ==
