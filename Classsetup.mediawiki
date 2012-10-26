@@ -68,4 +68,11 @@ Once you have created your classes you can specify them like normal through the 
             default: Warrior
 </pre>
 
-since many people
+There is also a new class used only used for Heroes '''chosenClass''' which will allow players to receive the items configured in the BattleArena/classes.yml for their already chosen class.
+=== Example ===
+<pre>
+    onSpawn:
+        options: []
+        giveClass:
+            default: chosenClass
+</pre>
