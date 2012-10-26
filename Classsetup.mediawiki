@@ -55,4 +55,17 @@ under '''giveClass'''. put '''team1: gladiator''', '''team2: archer''', and '''d
             default: monk
 </pre>
 
- 
+== Using Heroes classes ==
+To use heroes as classes you will first need to add the items and enchants you want to give for each Heroes class into the BattleArena/classes.yml(see this for more info [[https://github.com/alkarinv/BattleArena/wiki/Classsetup#wiki-Creating_new_classes]]).
+
+Once you have created your classes you can specify them like normal through the giveClass.
+
+=== Example ===
+<pre>
+    onSpawn:
+        options: []
+        giveClass:
+            default: Warrior
+</pre>
+
+since many people
