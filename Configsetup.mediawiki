@@ -184,22 +184,34 @@ During the match many different transitions can happen
 # onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
 # onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
 
-=== Valid options ===
-valid options for everything but preReqs (which has a special set of options)
-* clearInventory,
-* giveItems: needs a list under items
-* teleportIn
+== Valid options ==
+=== Prerequisite Options === 
+Options that are valid preReqs:
+* clearInventory : will save a players inventory, and then will clear their inventory when they enter the arena.  Items will be returned at the end of the match.
+* money=&lt;money> : Charge money for players to join this type of match/event.
+* levelRange=&lt;range> : Only allow players that have the specified levels to join.  Example levelRange:10+ <- only allow players that have 10 or more levels to join (Works with Heroes classes)
+
+=== Normal Options ===
+valid options for all stages (excluding preReqs)
+* clearInventory : clears the inventory of the player
+* giveItems: give the player the specified items.  needs a list under items:
+* teleportIn : teleports a player into a waitroom
+* teleportIn : teleports a player into the arena
 * teleportOut
+* teleportTo=&lt;world,x,y,z> : teleport players to the given location
 * pvpon or pvpoff
-* health=&lt;health amount>
-* hunger=&lt;hunger amount>
-* money=&lt;money to give>
-* experience=&lt;exp to give>
-* teamPvpOn : if not specified defaults to off
-* respawn: 
+* health=&lt;health amount> : set the health of the player (20 is max)
+* hunger=&lt;hunger amount> : set the hunger of the player (20 is max)
+* money=&lt;money to give> : give the player money
+* experience=&lt;exp to give> : give the player experience
+* pvpOn : set PvP damage to be on (overrides most other plugins). Friendly fire is off
+* pvpOff : set PvP damage to be off (overrides most other plugins). No damage between players permitted
+* invincible : make players invincible
+* respawn: respawn the player (This options should only be used in onDeath:)
+* respawnRandom: respawn the player at a random spawn location (This options should only be used in onDeath:)
 * enchants: needs a list of enchants under enchants
 * deEnchant: get rid of all potion effects on player
 * disguiseAll=&lt;name>: disguise all players with the given value
 * undisguise: undisguise players
 * storeExperience/restoreExperience: store/restore Experience 
-* storeItems/restoreItems : store/restore items
+* storeItems/restoreItems : store/restore 
