@@ -39,10 +39,10 @@ skirmish:
 
 === Valid Options ===
 More options will be added as requested
-* wgClearRegion : clears the region of any items
-* wgNoLeave : players in the arena can't leave the region
-* wgNoEnter : players cant enter the arena region (except for fighting players)
-* wgResetRegion : resets the region to the way it was when you added it via '''/arena alter addRegion'''.
+* '''wgClearRegion''' : clears the region of any items
+* '''wgNoLeave''' : players in the arena can't leave the region
+* '''wgNoEnter''' : players cant enter the arena region (except for fighting players)
+* '''wgResetRegion''' : resets the region to the way it was when you added it via '''/arena alter addRegion'''.
 
 == Return to Wiki ==
 [[Home]]
