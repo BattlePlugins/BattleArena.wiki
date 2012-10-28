@@ -21,7 +21,8 @@ This will run the scheduled events in order. Starting when the previous finishes
 == Listing Scheduled Events ==
 * '''bas list'''
 
-
+== Running Scheduled Events at startup ==
+* see [[Running Events at Startup|https://github.com/alkarinv/BattleArena/wiki/Configsetup#wiki-Running_events_after_a_restart]]
 
 
 == Return to index ==
