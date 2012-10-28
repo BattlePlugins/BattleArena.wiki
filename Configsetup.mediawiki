@@ -9,6 +9,16 @@ Or if you are changing the config of one of the plugins that uses BattleArena(li
 Spleef Example:
 * '''/spleef reload'''
 
+== Scheduled Event Options ==
+=== Running events after a restart ===
+There is a config option called '''onServerStart: []'''.  If you want to start running scheduled events continuously add the option '''startContinuous''', if you just want to start the next event, put '''startNext'''.
+Example:
+<pre>
+defaultOptions:
+    onServerStart: [startContinuous]
+</pre>
+
+
 == Message Options ==
 
 === Changing who gets announcements ===
