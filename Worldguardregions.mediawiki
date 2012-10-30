@@ -22,7 +22,7 @@ skirmish:
         options: [teleportOut]
     winner:
         options: [health=20, hunger=20]
- </pre>
+</pre>
 After changing, adding in '''wgNoLeave''' and '''wgClearRegion'''
 <pre>
 ### Skirmish 
@@ -35,10 +35,10 @@ skirmish:
         options: [teleportOut, wgClearRegion]
     winner:
         options: [health=20, hunger=20]
- </pre>
+</pre>
 
 === Resetting an arena ===
-You can now reset an arena back to the state it was at when you first typed '''/arena alter <arena name> addRegion'''.  To do this you simply add '''wgResetRegion''' to whichever stage you would like.  You can add the stage if it doesn't exist (just make sure it lines up appropriately with other stages! Yaml Files are very finicky!)
+You can now reset an arena back to the state it was at when you first typed '''/arena alter &lt;arena name> addRegion'''.  To do this you simply add '''wgResetRegion''' to whichever stage you would like.  You can add the stage if it doesn't exist (just make sure it lines up appropriately with other stages! Yaml Files are very finicky!)
 
 Steps
 * Open up your config.yml
