@@ -37,6 +37,23 @@ skirmish:
         options: [health=20, hunger=20]
  </pre>
 
+=== Resetting an arena ===
+You can now reset an arena back to the state it was at when you first typed '''/arena alter <arena name> addRegion'''.  To do this you simply add '''wgResetRegion''' to whichever stage you would like.  You can add the stage if it doesn't exist (just make sure it lines up appropriately with other stages! Yaml Files are very finicky!)
+
+Steps
+* Open up your config.yml
+* Add in the worldguard option '''wgResetRegion'''
+
+Example: Where the map is reset both when the match is opened, and when it is finished.
+<pre>
+### Skirmish 
+skirmish:
+    onOpen:
+        options: [wgResetRegion]
+    onComplete:
+        options: [teleportOut, wgResetRegion]
+</pre>
+
 === Valid Options ===
 More options will be added as requested
 * '''wgClearRegion''' : clears the region of any items
