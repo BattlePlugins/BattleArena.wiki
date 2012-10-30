@@ -7,7 +7,7 @@ Examples:
 * '''/spleef duel alkarin_v lducks''' : Challenge both alkarin_v and lDucks to a spleef duel. (chances are you will lose, I'm horrible but he is very good)
 
 === Permissions ===
-* '''arena.<match type>.duel'''
+* '''arena.&lt;match type>.duel'''
 Examples:
 * '''/arena.skirmish.duel''' 
 * '''/arena.spleef.duel''' 
