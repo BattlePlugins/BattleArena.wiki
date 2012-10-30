@@ -22,6 +22,12 @@ examples:
 Example
 * '''arena.class.use.gladiator'''
 
+== Dueling ==
+* '''arena.&lt;match type>.duel'''
+Examples:
+* '''/arena.skirmish.duel''' 
+* '''/arena.spleef.duel''' 
+
 === Permissions for Other Plugins using BattleArena ===
 It's the same as above only substitute the name of the new match/event
 Examples:
