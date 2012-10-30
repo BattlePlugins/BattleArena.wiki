@@ -6,6 +6,7 @@
 === Adding different options to your arena ===
 * Open up your config.yml
 * Add in the worldguard options to any stages you would like them in
+* Reload the config '''/arena reload''' (if you are using an addon plugin like spleef '''/spleef reload''')
 
 Example:
 Say you want to make it so that items on the floor are cleared when a match is complete.  While they are fighting you want to make them not be able to run away.  Let's edit the skirmish to make this happen.
