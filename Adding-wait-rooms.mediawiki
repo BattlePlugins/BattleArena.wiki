@@ -1,8 +1,11 @@
+= Adding Waitrooms =
 Many people like to have waitrooms for their events. To add a waitroom to an event you need to do the following.
 # Edit the config.yml and add in the option '''teleportWaitRoom''' to whatever stage you want (usually '''onJoin''' or '''onPreStart''').  If you are making the waitroom for a Match like skirmish or paintball, you probably want it in '''onPreStart'''.
 # Add at least one waitroom to the arenas for that type. 
 
-== Walkthrough Example ==
+Look at the examples below to help you set up a match or event
+
+== Event Walkthrough Example ==
 Lets assume that you want to change the FreeForAll to use a waiting room.
 # Find the section in the config.yml that deals with FreeForAlls, freeForAll:
 # Find the match stage '''onJoin'''.
@@ -33,6 +36,34 @@ freeForAll:
             - leather_leggings: 1
             - leather_boot: 1
             - bread: 5
+    onStart:
+        options: [teleportIn, pvpOn]
+    onComplete:
+        options: [teleportOut, clearInventory, deEnchant, undisguise]
+</pre>
+
+== Match Walkthrough Example ==
+Lets assume that you want to change the battleground(bg) to use a wait room.  Let's also make the match start in 30 seconds so they have that much time to stay in the waitroom before starting.
+# Find the section in the config.yml that deals with battlegrounds, battleground:
+# Find the match stage '''onPrestart'''.
+# Change the option '''teleportIn''' to '''teleportWaitroom'''
+# Now we need to add '''teleportIn''' to  '''onStart'''
+# Reload the config, using '''/arena reload'''
+# Add a waitroom to your bg arena.  '''/bg alter &ltarena name> waitroom 1'''
+# add in the option secondsTillMatch: &lt;seconds> inside of battleground:
+
+Example:
+<pre>
+battleground:
+    secondsTillMatch: 30
+    preReqs:
+        options: [clearInventory]
+    onOpen:
+        options: [pvpOff]
+    onPrestart:
+        options: [pvpOff, teleportWaitroom, giveItems, deEnchant]
+        items: # ignored if options doesnt have "giveItems"
+            - iron_sword: 1
     onStart:
         options: [teleportIn, pvpOn]
     onComplete:
