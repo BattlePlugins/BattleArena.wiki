@@ -1,7 +1,7 @@
 == Item Enchants ==
 Valid formats are 
 * &lt;name>
-* &lt;name>&lt;power>
+* &lt;name>:&lt;power>
 
 === Example ===
 * - diamond_sword sharp:3 fire:2
