@@ -1,0 +1,35 @@
+== Item Enchants ==
+Valid formats are 
+* &lt;name>
+* &lt;name>&lt;power>
+
+=== Example ===
+* - diamond_sword sharp:3 fire:2
+
+== Enchant List ==
+* '''smite'''
+* '''sharp'''
+* '''sharp'''
+* '''fire'''
+* '''fire'''
+* '''exp'''
+* '''blast'''
+* '''arrow'''
+* '''proj'''
+* '''fall'''
+* '''prot'''
+* '''respiration'''
+* '''oxygen'''
+* '''aqua'''
+* '''arth'''
+* '''knockback'''
+* '''loot'''
+* '''dig'''
+* '''eff'''
+* '''silk'''
+* '''flame'''
+* '''power'''
+* '''punch'''
+* '''inf'''
+* '''unbreaking'''
+* '''dura'''
