@@ -72,7 +72,7 @@ skirmish:
     teamSize: 4
 </pre>
 
-== Match Options ==
+== Match & Event Options ==
 === Changing the length of a match ===
 * add the option '''matchTime: &lt;x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
 Example:
@@ -156,6 +156,19 @@ Example:
 battleground:
     preReqs:
         options: [withinDistance=30] # limit joining to players within 30 blocks of the arena 
+</pre>
+
+=== Changing how a match is won (victoryCondition) ===
+Add a configuration section '''victoryCondition''' to the match/event. 
+
+Current Valid victoryConditions
+* lastManStanding
+* highestKills
+
+Example:
+<pre>
+battleground:
+    victoryCondition: highestKills
 </pre>
 
 = classes.yml =
