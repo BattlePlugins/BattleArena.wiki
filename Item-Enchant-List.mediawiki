@@ -4,7 +4,7 @@ Valid formats are
 * &lt;name>:&lt;power>
 
 === Example ===
-* - diamond_sword sharp:3 fire:2
+* - diamond_sword sharp:3 fire:2 1
 
 == Enchant List ==
 * '''smite'''
