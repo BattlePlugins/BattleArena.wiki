@@ -240,7 +240,7 @@ valid options for all stages (excluding preReqs)
 valid options for onDeath.  You can also use any of the Normal options, but the following are special to onDeath only(or just very useful).
 * clearInventory : clears the inventory of the player
 * respawn: respawn the player (This options should only be used in onDeath:)
-* respawnRandom: respawn the player at a random spawn location (This options should only be used in onDeath:)
+* randomRespawn: respawn the player at a random spawn location (This options should only be used in onDeath:)
 
 === onSpawn Options ===
 valid options for onSpawn.  You can also use any of the Normal options, but the following are special to 
