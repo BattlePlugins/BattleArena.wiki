@@ -116,6 +116,33 @@ Example:
           - fish: 1
 </pre>
 
+=== Giving money for getting first place in a tournament ===
+* add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''firstPlace:''' if it doesn't exist.
+* To give money to the losers, do the same but in the section '''losers:'''
+Example:
+<pre>
+    firstPlace:
+        options: [money=100]
+    participants:
+        options: [money=5]
+</pre>
+
+=== Giving items for getting first place/ participating in a tournament ===
+* add the option '''giveItems''' into the '''firstPlace:''' config section.  Create the section '''firstPlace:''' if it doesn't exist.  After that you will need to list out your items: in a list below the options (see below example) 
+* To give money to the losers, do the same but in the section '''participants:'''
+Example:
+<pre>
+    firstPlace:
+        options: [giveItems]
+        items:
+          - diamond: 1
+          - gold_ingot: 1
+    participants:
+        options: [giveItems]
+        items:
+          - fish: 1
+</pre>
+
 === Clearing Inventory on Death ===
 * add the option '''clearInventory''' into the '''onDeath:''' config section.  Create the section '''onDeath:''' if it doesn't exist.
 Example:
