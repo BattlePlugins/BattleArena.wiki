@@ -217,7 +217,7 @@ battleground:
 valid options for all stages (excluding preReqs)
 * clearInventory : clears the inventory of the player
 * giveItems: give the player the specified items.  needs a list under items: [[Valid Enchants|https://github.com/alkarinv/BattleArena/wiki/Item-Enchant-List]]
-* teleportIn : teleports a player into a waitroom
+* teleportWaitroom : teleports a player into a waitroom
 * teleportIn : teleports a player into the arena
 * teleportOut
 * teleportTo=&lt;world,x,y,z> : teleport players to the given location
