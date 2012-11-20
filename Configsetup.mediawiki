@@ -230,7 +230,7 @@ valid options for all stages (excluding preReqs)
 * pvpOff : set PvP damage to be off (overrides most other plugins). No damage between players permitted
 * invincible : make players invincible
 * enchants: needs a list of potion effects under enchants. [[Potion Effect List|https://github.com/alkarinv/BattleArena/wiki/Potion-Effect-List]]
-* deEnchant: get rid of all potion effects on player
+* deEnchant: get rid of all potion effects on player.  If you have Heroes it will also remove heroes effects.
 * disguiseAll=&lt;name>: disguise all players with the given value
 * undisguise: undisguise players
 * storeExperience/restoreExperience: store/restore Experience 
