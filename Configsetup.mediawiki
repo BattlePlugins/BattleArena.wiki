@@ -116,7 +116,7 @@ Example:
           - fish: 1
 </pre>
 
-=== Giving money for getting first place in a tournament ===
+=== Giving money for getting first place/participating in a tournament ===
 * add the option '''money=&lt;amount''' into the '''winner:''' config section.  Create the section '''firstPlace:''' if it doesn't exist.
 * To give money to the losers, do the same but in the section '''losers:'''
 Example:
