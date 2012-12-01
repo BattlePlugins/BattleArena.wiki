@@ -9,6 +9,11 @@ You will need BattleTracker. http://dev.bukkit.org/server-mods/battletracker/|Ba
 
 === Matches/Events ===
 
+== Message Questions ==
+=== How do I change who gets messages ===
+There is a section in the config.yml that shows how to set up messages to the server and players.
+[[Configsetup#wiki-Message_Options]]
+
 == Config Questions ==
 === How do you change the number of players in a match ===
 Check out the Config setup help [[Configsetup#wiki-Changing_the_number_of_teams]]
