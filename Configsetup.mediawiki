@@ -21,7 +21,7 @@ defaultOptions:
 
 == Message Options ==
 
-=== Changing who gets announcements ===
+=== Changing who gets match announcements ===
 If you want to change the announcement settings for '''all''' matches/events then change the options found inside of '''defaultOptions:'''
 Example:
 <pre>
@@ -40,6 +40,17 @@ skirmish:
         onPreStart: [ dontannounce ]  
         onStart: [ dontannounce ]  
         onVictory:  [ dontannounce ] 
+</pre>
+
+=== Changing who gets event announcements ===
+By default most event messages get announced to the server. If you want it to only be to people inside the event then change "announce" to "dontannounce".  If you have herochat or another vault based chat plugin you can change the channel of the messages by putting in "channel=&lt;channel>"
+<pre>
+    eventAnnouncements:
+        onCountDownToEvent: [ announce, server ]  ## event is now open
+        onOpen: [ announce, server ]  ## event is now open
+        onStart: [ announce, server ]  ## event is starting
+        onVictory:  [ announce, server ] ## event has been won
+        onCancel:  [ announce, server ] ## event has been cancelled
 </pre>
 
 
