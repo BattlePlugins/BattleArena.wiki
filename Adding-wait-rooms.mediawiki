@@ -49,7 +49,7 @@ Lets assume that you want to change the battleground(bg) to use a wait room.  Le
 # Change the option '''teleportIn''' to '''teleportWaitroom'''
 # Now we need to add '''teleportIn''' to  '''onStart'''
 # Reload the config, using '''/arena reload'''
-# Add a waitroom to your bg arena.  '''/bg alter &ltarena name> waitroom 1'''
+# Add a waitroom to your bg arena.  '''/bg alter &lt;arena name> waitroom 1'''
 # add in the option secondsTillMatch: &lt;seconds> inside of battleground:
 
 Example:
