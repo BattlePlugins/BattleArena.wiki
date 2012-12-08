@@ -3,6 +3,8 @@ Just add another class underneath '''classes:''' inside of the '''classes.yml'''
 
 items and enchant sections are both optional. 
 
+Players will still need permissions to use see [[Class Perms|https://github.com/alkarinv/BattleArena/wiki/Permissions#wiki-Class_Signs]]
+
 === Example ===
 <pre>
 classes:
