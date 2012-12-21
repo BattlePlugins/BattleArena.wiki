@@ -38,6 +38,9 @@ Events include Free For All, Deathmatch, Tournament.
 ### Class setup (choosing classes and class signs)
 [[Class Setup|ClassSetup]]
 
+### Creating custom matches/events
+[[Custom Matches and Events |CustomCompetitions]]
+
 ## Commands
 ### Player Commands
 [[Player Commands|PlayerCommands]]
