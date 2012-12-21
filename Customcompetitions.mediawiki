@@ -17,7 +17,7 @@ SuperPaintball:
     arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
     rated: true # if database is enabled
     prefix: "&f[SuperPaintball]&e"
-    cmd: spb
+    cmd: spb #what they will have to type to join in this case /spb join
     ### You can delete any stages/transitions that have no options
     ### for a list of options see wiki
     preReqs: ## Prerequisites for joining
