@@ -2,11 +2,13 @@ To add a spawn for an item or mob do the following. use the command ArenaAlter (
 # '''/aa select &lt;arena>''' : select the arena you want to alter
 # '''/aa addSpawn &lt;mob> &lt;index>''' : add a mob spawn to your location.  
 # '''/aa addSpawn &lt;item> &lt;index>''' : add an item spawn to your location
+# '''/aa addSpawn &lt;item> &lt;number> &lt;index>''' : add the number of items to your location
 
 Example
 # '''/aa addSpawn wolf 1''' : add a wolf to your location. Index # 1
 # '''/aa addSpawn wolf 2''' : add 2nd wolf to your location. Index # 2
 # '''/aa addSpawn diamond_sword 3''' : add a diamond sword to your location. Index # 3
+# '''/aa addSpawn arrow 32 4''' : add 32 arrows to your location. Index # 4
 
 Extra things:
 To spawn an item with a specific spawn time or respawn time, you can use:
