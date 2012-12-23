@@ -202,6 +202,9 @@ Add a configuration section '''victoryCondition''' to the match/event.
 Current Valid victoryConditions
 * lastManStanding
 * highestKills
+* nDeaths (To be changed to nLives)
+* timeLimit (Nobody will ever win)
+* noTeamsLeft (All teams are dead)
 
 Example:
 <pre>
