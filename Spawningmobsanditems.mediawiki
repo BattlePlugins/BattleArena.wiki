@@ -4,7 +4,7 @@ To add a spawn for an item or mob do the following. use the command ArenaAlter (
 # '''/aa addSpawn &lt;item> &lt;index>''' : add an item spawn to your location
 # '''/aa addSpawn &lt;item> &lt;number> &lt;index>''' : add the number of items to your location
 
-Example
+Examples
 # '''/aa addSpawn wolf 1''' : add a wolf to your location. Index # 1
 # '''/aa addSpawn wolf 2''' : add 2nd wolf to your location. Index # 2
 # '''/aa addSpawn diamond_sword 3''' : add a diamond sword to your location. Index # 3
@@ -12,6 +12,9 @@ Example
 
 Extra things:
 To spawn an item with a specific spawn time or respawn time, you can use:
-# '''/aa addSpawn item_name fs=30 rs=50 1''': Spawns one item 30 seconds into the game, and respawns it every 50 seconds after that. You could do it like 
-# '''/aa addSpawn item_name rs=50 fs=30 1''' if you wanted.
-# '''/aa addSpawn item_name sharp:1 1''' also works to add enchants.
+# '''/aa addSpawn &lt;item> fs=&lt;seconds> rs=&lt;seconds> &lt;index>''': fs (first spawn time in seconds), rs=(respawn time in seconds)
+
+Examples:
+# '''/aa addSpawn bow fs=30 rs=50 1''': Spawns one bow 30 seconds into the game, and respawns it every 50 seconds after that. You could do it like 
+# '''/aa addSpawn diamond rs=50 fs=30 1''' if you wanted.
+# '''/aa addSpawn diamond_sword sharp:1 1''' also works to add enchants.
