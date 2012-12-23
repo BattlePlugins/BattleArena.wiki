@@ -52,8 +52,5 @@ Events include Free For All, Deathmatch, Tournament.
 
 [[FAQ|FAQ]]
 
-***
-[[ChangeLog]]
-
-***
-Pre 3.6.5: [[OldWiki|pre3.6.5]] 
+# [[API|API]]
+For all the [[API|API]] help check here.
