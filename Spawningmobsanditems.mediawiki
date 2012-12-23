@@ -12,6 +12,6 @@ Example
 
 Extra things:
 To spawn an item with a specific spawn time or respawn time, you can use:
-# '''/aa addSpawn item_name 1 fs=30 rs=50''': Spawns one item 30 seconds into the game, and respawns it every 50 seconds after that. You could do it like 
-# '''/aa addSpawn item_name 1 rs=50 fs=30''' if you wanted.
+# '''/aa addSpawn item_name fs=30 rs=50 1''': Spawns one item 30 seconds into the game, and respawns it every 50 seconds after that. You could do it like 
+# '''/aa addSpawn item_name rs=50 fs=30 1''' if you wanted.
 # '''/aa addSpawn item_name sharp:1 1''' also works to add enchants.
