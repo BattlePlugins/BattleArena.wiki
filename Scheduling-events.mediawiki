@@ -1,11 +1,12 @@
 = Scheduling Events =
 You can schedule Events so that they run periodically (you can change the value in the BattleArena/config.yml under 'defaultOptions.timeBetweenScheduledEvents'). Then you can add events to the scheduler and start it. 
 
-command is battleArenaScheduler shorthand **/bas**
+== Command ==
+*'''/bas''' shorthand for '''battleArenaScheduler'''
 
 * '''/bas add &lt;commands that you would normally type to start an event>'''
 
-Examples: 
+=== Examples === 
 * '''/bas add tourney auto skirmish'''
 * '''/bas add ffa auto'''
 * '''/bas add ffa auto teamSize=1+ nTeams=2'''
