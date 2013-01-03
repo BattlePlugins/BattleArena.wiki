@@ -178,7 +178,7 @@ battleground:
 
 
 === Running commands ===
-Add in a section called "commands" inside of the stage you want (probably onEnter).
+Add in a section called "doCommands" inside of the stage you want (probably onEnter).
 The format is
 * &lt;player or console> &lt;commands that you want to run>
 The first player or console makes you run as the command as the operating console or as the player.
@@ -189,7 +189,7 @@ For example.  Lets say alkarin_v is entering the arena, and the command is "- pl
 
 <pre>
     onStart:
-        commands:
+        doCommands:
             - player fly stop
             - console deop player
 </pre>
