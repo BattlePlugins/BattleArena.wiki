@@ -176,6 +176,24 @@ battleground:
     victoryCondition: highestKills
 </pre>
 
+
+=== Running commands ===
+Add in a section called "commands" inside of the stage you want (probably onEnter).
+The format is
+* &lt;player or console> &lt;commands that you want to run>
+The first player or console makes you run as the command as the operating console or as the player.
+
+If in the commands the word "player" appears it will then be substituted with the player name.
+
+For example.  Lets say alkarin_v is entering the arena, and the command is "- player fly stop player".  This will run the command "fly stop alkarin_v" as the player "alkarin_v"
+
+<pre>
+    onStart:
+        commands:
+            - player fly stop
+            - console deop player
+</pre>
+
 === Limit arena joining to same world ===
 Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
 
