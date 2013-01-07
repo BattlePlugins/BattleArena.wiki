@@ -303,7 +303,7 @@ valid options for all stages (excluding preReqs)
 * teleportWaitroom : teleports a player into a waitroom
 * teleportIn : teleports a player into the arena
 * teleportOut : Teleport a player out of the arena
-* teleportTo=&lt;world,x,y,z> : teleport players to the given location
+* teleportTo=&lt;world,x,y,z> : teleport players to the given location (This is placed underneath options)
 * noTeleport : Prevent users from teleporting
 * noWorldChange : Prevent users from teleporting across worlds
 * health=&lt;health amount> : set the health of the player (20 is max)
