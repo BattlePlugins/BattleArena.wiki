@@ -26,7 +26,6 @@ main: mc.alk.crush.SuperCrushers
 
 
 == Registering your plugin with BattleArena ==
-This will change depending on whether you want a Match or an Event (see the wiki for the difference between the two).
 Registering takes the following
 # your plugin
 # The name of your competition
@@ -34,21 +33,12 @@ Registering takes the following
 # Your arena class (which extends Arena)
 # (optional) an executor for handling commands
 
-=== Example: Registering Match === 
+=== Example: Registering your new competition === 
 <pre>
 @Override
 	public void onEnable(){
 		/// Register our SuperCrushers Match type, the command will be "sc"
-		BattleArena.registerMatchType(this, "SuperCrushers", "sc", SuperCrusherArena.class);
-	}
-</pre>
-
-=== Example: Registering an Event === 
-<pre>
-@Override
-	public void onEnable(){
-		/// Register our SuperCrushers Event type, the command will be "sc"
-		BattleArena.registerEventType(this, "SuperCrushers", "sc", SuperCrusherArena.class);
+		BattleArena.registerCompetition(this, "SuperCrushers", "sc", SuperCrusherArena.class);
 	}
 </pre>
 
