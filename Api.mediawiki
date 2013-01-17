@@ -37,7 +37,7 @@ Registering takes the following
 <pre>
 @Override
 	public void onEnable(){
-		/// Register our SuperCrushers Match type, the command will be "sc"
+		/// Register our SuperCrushers plugin, the command will be "sc"
 		BattleArena.registerCompetition(this, "SuperCrushers", "sc", SuperCrusherArena.class);
 	}
 </pre>
