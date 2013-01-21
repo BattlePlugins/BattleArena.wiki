@@ -77,10 +77,18 @@ skirmish:
 
 === Changing the number of players on each team ===
 * add the option '''teamSize:''' with the team size to the base match/event type config
-Example:
+==== Example 1 ====
+Example to set 4 players per team:
 <pre>
 skirmish:
     teamSize: 4
+</pre>
+
+==== Example 2 ====
+Example to set 2 through 5 players per team:
+<pre>
+skirmish:
+    teamSize: 2-5
 </pre>
 
 == Match & Event Options ==
