@@ -247,13 +247,15 @@ See [[ClassSetup]]
 All stages and transitions can have '''any''' of the 'options'.
 
 === Match Stages ===
-A match is composed of 5 different stages.
+A match is composed of different stages.
 
 # onOpen: For events this happens when you open the event. For matches when players get matched from the queue.
 # onPrestart: time between onOpen and onStart.
 # onStart: Match starts
 # onVictory: One player or team is victorious
-# onComplete: match finished
+# onComplete: match was completed successfully
+# onCancel: match was cancelled
+# onFinish: happens after onComplete or onCancel
 
 === Match Transitions ===
 During the match many different transitions can happen
@@ -263,8 +265,13 @@ During the match many different transitions can happen
 # onJoin: player joining a match
 # onEnter: Happens when the player first enters the arena.  right after before they are teleported in.  
 # onLeave: Happens when the player leaves the arena(aka if they win(after onComplete), or if they die(and dont respawn) )
+# losers: Happens after onVictory, before onComplete, used for prizes
+# winner: Happens after onVictory, before onComplete, used for prizes
+# drawers: Happens after onVictory, before onComplete, used for prizes
+# firstPlace: Prizes for tournaments
+# participants: Prizes for tournaments
 
-== Valid options ==
+== Valid Options ==
 === Prerequisite Options === 
 Options that are valid preReqs:
 * noInventory : Players can not join or be teleported into the arena if they have items.
@@ -302,7 +309,6 @@ skirmish:
     onLeave:
         options: []
 </pre>
-
 
 === Normal Options ===
 valid options for all stages (excluding preReqs)
