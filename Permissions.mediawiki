@@ -1,7 +1,11 @@
 = Setting up Permissions
 
 == If you don't have a permissions plugin ==
-You can use this as a starting point for your server. Copy this [permissions.yml(http://pastebin.com/DVZiERpj) into your servers permission.yml.
+You can use this as a starting point for your server. Copy this 
+
+http://pastebin.com/DVZiERpj
+
+and put it into your servers permission.yml.  Then change as you want later.
 
 == Joining ==
 perm: '''arena.&lt;event>.join'''
