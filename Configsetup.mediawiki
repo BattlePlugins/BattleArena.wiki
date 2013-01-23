@@ -271,7 +271,7 @@ During the match many different transitions can happen
 # firstPlace: Prizes for tournaments
 # participants: Prizes for tournaments
 
-== Valid Options ==
+= Valid Options =
 === Prerequisite Options === 
 Options that are valid preReqs:
 * noInventory : Players can not join or be teleported into the arena if they have items.
@@ -346,9 +346,10 @@ valid options for all stages (excluding preReqs)
 
 === onDeath Options ===
 valid options for onDeath.  You can also use any of the Normal options, but the following are special to onDeath only(or just very useful).
-* clearInventory : clears the inventory of the player
+* clearInventory : clears the item drops
 * respawn: respawn the player (This options should only be used in onDeath:)
 * randomRespawn: respawn the player at a random spawn location (This options should only be used in onDeath:)
+* keepInventory: When players die they respawn with their same inventory (also will not drop items on death)
 
 === onSpawn Options ===
 valid options for onSpawn.  You can also use any of the Normal options, but the following are special to 
