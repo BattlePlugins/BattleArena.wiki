@@ -272,6 +272,7 @@ During the match many different transitions can happen
 # participants: Prizes for tournaments
 
 = Valid Options =
+[[Options]]
 === Prerequisite Options === 
 Options that are valid preReqs:
 * noInventory : Players can not join or be teleported into the arena if they have items.
