@@ -1,4 +1,12 @@
 = Valid Options =
+
+== Place anywhere Options ==
+Options that you can place in any stage and that will last the entire match
+* armorTeams : Use colored armor for teams
+* woolTeams: if there is more than 1 player on a team, give them wool heads
+* alwaysWoolTeams: always give the players wool heads
+* alwaysTeamNames: always use the team names (like red/blue) as opposed to the player names
+
 == Prerequisite Options == 
 Options that are valid preReqs:
 * noInventory : Players can not join or be teleported into the arena if they have items.
