@@ -40,8 +40,8 @@ Events include Free For All, Deathmatch, Tournament.
 ### Adding signs to join
 [[Command Signs|CommandSigns]]
 
-### Creating custom matches/events
-[[Custom Matches and Events |CustomCompetitions]]
+### Creating custom competitions
+[[Custom Competitions |CustomCompetitions]]
 
 ## Commands
 ### Player Commands
