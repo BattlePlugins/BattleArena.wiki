@@ -10,11 +10,13 @@
 ## Dueling other players/teams
 [[Dueling|Dueling]]
 
-## Running Events
-Unlike matches that can be joined at any time, and will be started whenever enough people join.  Events need to be opened, are announced to the server, and then will start after a given amount of time for everyone that has joined.
-Events include Free For All, Deathmatch, Tournament.
+## Running Competitions that have a JoinPhase
+Unlike a queue that can be joined at any time, and will be started whenever enough people join.  Competitions with a Join Phase need to be opened.
 
-[[Starting Events|Events]] : FreeForAll and Deathmatches
+When they are opened they are announced to the server, and then will start after a given amount of time for everyone that has joined.
+By default the competitions that do this are the FreeForAll, Deathmatch, and Tournament.
+
+[[Starting a Join Phase|Events]] : FreeForAll and Deathmatches
 
 [[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
 
