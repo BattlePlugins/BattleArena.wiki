@@ -2,9 +2,9 @@
 ## First Steps
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
 
-[[Creating arenas for other Match types and Events|Creating arenas for other Match types and Events]] : Creating other arenas.
+[[Creating arenas for other competitions|Creating arenas for other Match types and Events]] : Creating other arenas.
 
-## What are the different matches and events
+## What are the different Competitions
 [[What are the different types|What are the different types]]
 
 ## Dueling other players/teams
