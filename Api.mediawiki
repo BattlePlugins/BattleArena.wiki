@@ -88,7 +88,8 @@ SuperCrusher:  ### This should be exactly the same as the name you registered
     prefix: "&6[SuperCrusher]&e"
     cmd: sc
     nTeams: 2+
-    teamSize: 1+
+    teamSize: 1
+    joinType: Queue ## there are 2 join types, Queue and JoinPhase
     victoryCondition: LastManStanding
     ### You can delete any stages/transitions that have no options
     ### for a list of options see wiki
