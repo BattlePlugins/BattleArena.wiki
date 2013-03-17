@@ -13,11 +13,11 @@ perm: '''arena.&lt;event>.join'''
 examples:
 * '''arena.arena.join'''
 * '''arena.skirmish.join'''
-* '''arena.col.join'''
-* '''arena.bg.join'''
+* '''arena.colosseum.join'''
+* '''arena.battleground.join'''
 * '''arena.tourney.join'''
-* '''arena.ffa.join'''
-* '''arena.dm.join'''
+* '''arena.freeforall.join'''
+* '''arena.deathmatch.join'''
 
 == Class Signs ==
 * '''arena.class.use.&lt;classname>'''
