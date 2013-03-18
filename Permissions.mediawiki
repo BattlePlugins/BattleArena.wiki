@@ -54,7 +54,7 @@ Examples (if my default group was called '''players''')
 * pex group players add arena.join.skirmish
 * pex group players add arena.join.capturetheflag
 
-== Group Manager
+== Group Manager ==
 Use this command to add permissions to the default group
 
 * mangaddp &lt;group> &lt;permission>
