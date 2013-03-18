@@ -1,11 +1,4 @@
-= Setting up Permissions
-
-== If you don't have a permissions plugin ==
-You can use this as a starting point for your server. Copy this 
-
-http://pastebin.com/DVZiERpj
-
-and put it into your servers permission.yml.  Then change as you want later.
+= Permission nodes
 
 == Joining ==
 perm: '''arena.join.&lt;event>'''
@@ -45,6 +38,14 @@ Permission to create,delete, etc.  You can either be '''op''' or have the follow
 perm: '''arena.admin'''
 
 = Adding Permissions =
+
+== (Default) If you don't have a permissions plugin ==
+You can use this as a starting point for your server. Copy this 
+
+http://pastebin.com/DVZiERpj
+
+and put it into your servers permission.yml.  Then change as you want later.
+
 == PermissionsEx ==
 You need to add the permissions to whatever your default group is.
 
@@ -52,4 +53,3 @@ You need to add the permissions to whatever your default group is.
 Examples (if my default group was called '''players''')
 * pex group <group> add arena.join.skirmish
 * pex group <group> add arena.join.capturetheflag
-
