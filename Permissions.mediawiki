@@ -8,16 +8,16 @@ http://pastebin.com/DVZiERpj
 and put it into your servers permission.yml.  Then change as you want later.
 
 == Joining ==
-perm: '''arena.&lt;event>.join'''
+perm: '''arena.join.&lt;event>'''
 
 examples:
-* '''arena.arena.join'''
-* '''arena.skirmish.join'''
-* '''arena.colosseum.join'''
-* '''arena.battleground.join'''
-* '''arena.tourney.join'''
-* '''arena.freeforall.join'''
-* '''arena.deathmatch.join'''
+* '''arena.join.arena'''
+* '''arena.join.skirmish'''
+* '''arena.join.colosseum'''
+* '''arena.join.battleground'''
+* '''arena.join.tourney'''
+* '''arena.join.freeforall'''
+* '''arena.join.deathmatch'''
 
 == Class Signs ==
 * '''arena.class.use.&lt;classname>'''
@@ -27,18 +27,29 @@ Example
 * '''arena.class.use.gladiator'''
 
 == Dueling ==
-* '''arena.&lt;match type>.duel'''
+* '''arena.duel.&lt;type>'''
 Examples:
-* '''/arena.skirmish.duel''' 
-* '''/arena.spleef.duel''' 
+* '''/arena.duel.skirmish''' 
+* '''/arena.duel.spleef''' 
 
 === Permissions for Other Plugins using BattleArena ===
-It's the same as above only substitute the name of the new match/event
+It's the same as above only substitute the name of the new type
 Examples:
-* '''arena.paintball.join''' : for paintball
-* '''arena.spleef.join''' : for spleef
+* '''arena.join.paintball''' : for paintball
+* '''arena.join.spleef''' : for spleef
+* '''arena.join.capturetheflag''' : for spleef
 
 == Admins ==
 Permission to create,delete, etc.  You can either be '''op''' or have the following
 
 perm: '''arena.admin'''
+
+= Adding Permissions =
+== PermissionsEx ==
+You need to add the permissions to whatever your default group is.
+
+* pex group <group> add <permission>
+Examples (if my default group was called '''players''')
+* pex group <group> add arena.join.skirmish
+* pex group <group> add arena.join.capturetheflag
+
