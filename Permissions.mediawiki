@@ -51,5 +51,5 @@ You need to add the permissions to whatever your default group is.
 
 * pex group &lt;group> add &lt;permission>
 Examples (if my default group was called '''players''')
-* pex group &lt;group> add arena.join.skirmish
-* pex group &lt;group> add arena.join.capturetheflag
+* pex group players add arena.join.skirmish
+* pex group players add arena.join.capturetheflag
