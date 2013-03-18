@@ -1,8 +1,16 @@
 You can create your own custom matches and events with separate names, commands, messages, and options.
 
-To do this you will have to make a new config section with the properties you will want.  If you are just using BattleArena make the config inside of BattleArena/config.yml, if you are using an add-on plugin like ArenaPaintball make a new config yaml file with the name of the competition you are making.
+To do this you will have to make a new config file with the properties you will want. The important thing is that the name of the config file and the configuration section be named the same thing.
 
-== Add On example ==
+For example if you have a SuperArenaConfig.yml, then the inside should look like.
+{{{
+SuperArena:
+    enabled: true
+    ...
+}}}
+Notice the config name and the configuration section match.
+
+== Example ==
 Example creating a new Paintball match called SuperPaintball.
 
 # Copy the [[ArenaPaintball/PaintballConfig.yml|https://github.com/alkarinv/ArenaPaintball/blob/master/PaintballConfig.yml]] and make a new config file called ArenaPaintball/SuperPaintballConfig.yml
@@ -17,9 +25,15 @@ SuperPaintball:
     arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
     rated: true # if database is enabled
     prefix: "&f[SuperPaintball]&e"
+    joinType: Queue
+    victoryCondition: LastManStanding
+    nTeams: 2+
+    teamSize: 1
     cmd: spb #what they will have to type to join in this case /spb join
     ### You can delete any stages/transitions that have no options
     ### for a list of options see wiki
+    defaults:
+        options: []
     preReqs: ## Prerequisites for joining
         options: []
     onEnter:
