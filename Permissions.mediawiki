@@ -49,7 +49,7 @@ and put it into your servers permission.yml.  Then change as you want later.
 == PermissionsEx ==
 You need to add the permissions to whatever your default group is.
 
-* pex group <group> add <permission>
+* pex group &lt;group> add &lt;permission>
 Examples (if my default group was called '''players''')
-* pex group <group> add arena.join.skirmish
-* pex group <group> add arena.join.capturetheflag
+* pex group &lt;group> add arena.join.skirmish
+* pex group &lt;group> add arena.join.capturetheflag
