@@ -33,3 +33,4 @@ Valid formats are
 * '''inf'''
 * '''unbreaking'''
 * '''dura'''
+* '''thorns'''
