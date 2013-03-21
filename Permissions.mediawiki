@@ -1,16 +1,16 @@
 = Permission nodes
 
 == Joining ==
-perm: '''arena.join.&lt;event>'''
+perm: '''arena.&lt;event.join>'''
 
 examples:
-* '''arena.join.arena'''
-* '''arena.join.skirmish'''
-* '''arena.join.colosseum'''
-* '''arena.join.battleground'''
-* '''arena.join.tourney'''
-* '''arena.join.freeforall'''
-* '''arena.join.deathmatch'''
+* '''arena.arena.join'''
+* '''arena.skirmish.join'''
+* '''arena.colosseum.join'''
+* '''arena.battleground.join'''
+* '''arena.tourney.join'''
+* '''arena.freeforall.join'''
+* '''arena.deathmatch.join'''
 
 == Class Signs ==
 * '''arena.class.use.&lt;classname>'''
@@ -28,9 +28,9 @@ Examples:
 === Permissions for Other Plugins using BattleArena ===
 It's the same as above only substitute the name of the new type
 Examples:
-* '''arena.join.paintball''' : for paintball
-* '''arena.join.spleef''' : for spleef
-* '''arena.join.capturetheflag''' : for spleef
+* '''arena.paintball.join''' : for paintball
+* '''arena.spleef.join''' : for spleef
+* '''arena.capturetheflag.join''' : for spleef
 
 == Admins ==
 Permission to create,delete, etc.  You can either be '''op''' or have the following
@@ -51,8 +51,8 @@ You need to add the permissions to whatever your default group is.
 
 * pex group &lt;group> add &lt;permission>
 Examples (if my default group was called '''players''')
-* pex group players add arena.join.skirmish
-* pex group players add arena.join.capturetheflag
+* pex group players add arena.skirmish.join
+* pex group players add arena.capturetheflag.join
 
 == Group Manager ==
 Use this command to add permissions to the default group
@@ -60,5 +60,5 @@ Use this command to add permissions to the default group
 * mangaddp &lt;group> &lt;permission>
 
 Examples (if my default group was called '''players''')
-* mangaddp players arena.join.battleground
-* mangaddp players arena.join.colosseum
+* mangaddp players arena.battleground.join
+* mangaddp players arena.colosseum.join
