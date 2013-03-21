@@ -1,7 +1,7 @@
 = Permission nodes
 
 == Joining ==
-perm: '''arena.&lt;event.join>'''
+perm: '''arena.&lt;event>.join'''
 
 examples:
 * '''arena.arena.join'''
