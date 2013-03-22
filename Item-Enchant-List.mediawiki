@@ -9,8 +9,6 @@ Valid formats are
 == Enchant List ==
 * '''smite'''
 * '''sharp'''
-* '''sharp'''
-* '''fire'''
 * '''fire'''
 * '''exp'''
 * '''blast'''
