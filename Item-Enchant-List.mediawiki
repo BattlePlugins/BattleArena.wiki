@@ -41,7 +41,7 @@ Valid formats are
 ! scope="col"| Plugin Abbr.
 ! scope="col"| Minecraft Name
 ! scope="col"| Bukkit API Class
-! scope="col"| align="center"| Max Level
+! scope="col"| Max Level
 ! scope="col"| Description
 |-
 |0
