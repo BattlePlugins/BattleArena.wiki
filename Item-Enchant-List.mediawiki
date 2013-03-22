@@ -52,7 +52,7 @@ Valid formats are
 |Reduces damage
 |-
 |1
-|fire
+|?
 |Fire Protection
 |PROTECTION_FIRE
 |4
@@ -197,6 +197,13 @@ Valid formats are
 |ARROW_INFINITE
 |1
 |Gives inifinite arrows when using a bow
+|-
+|?
+|fire
+|?
+|?
+|?
+|?
 |-
 |?
 |exp
