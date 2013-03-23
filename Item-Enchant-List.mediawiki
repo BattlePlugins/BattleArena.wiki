@@ -37,7 +37,7 @@ Valid formats are
 
 {| class="wikitable"
 |-
-! scope="col"| IED
+! scope="col"| EID
 ! scope="col"| Plugin Abbr.
 ! scope="col"| Minecraft Name
 ! scope="col"| Bukkit API Class
