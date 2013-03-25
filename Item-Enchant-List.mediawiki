@@ -52,7 +52,7 @@ Valid formats are
 |Reduces damage
 |-
 |1
-|?
+|protfire
 |Fire Protection
 |PROTECTION_FIRE
 |4
@@ -129,7 +129,7 @@ Valid formats are
 |Knocks back targets when hit
 |-
 |20
-|?
+|fire
 |Fire Aspect
 |FIRE_ASPECT
 |2
@@ -164,7 +164,7 @@ Valid formats are
 |Increases item durability
 |-
 |35
-|?
+|fortune
 |Fortune
 |LOOT_BONUS_BLOCKS
 |3
@@ -197,18 +197,5 @@ Valid formats are
 |ARROW_INFINITE
 |1
 |Gives inifinite arrows when using a bow
-|-
-|?
-|fire
-|?
-|?
-|?
-|?
-|-
-|?
-|exp
-|?
-|?
-|?
-|?
-|}
+|
+
