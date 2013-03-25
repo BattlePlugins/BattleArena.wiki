@@ -59,21 +59,21 @@ Valid formats are
 |Reduces damage from fire
 |-
 |2
-|fall
+|protfall
 |Feather Falling
 |PROTECTION_FALL
 |4
 |Reduces damage from falling
 |-
 |3
-|blast
+|protblast
 |Blast Protection
 |PROTECTION_EXPLOSIONS
 |4
 |Reduces damage from explosions
 |-
 |4
-|proj
+|protproj or protarrow
 |Projectile Protection
 |PROTECTION_PROJECTILE
 |4
