@@ -27,6 +27,9 @@ There is a section in the config.yml that shows how to set up messages to the se
 [[Configsetup#wiki-Message_Options]]
 
 == Config Questions ==
+=== Where is the list of item enchants!!!!?? ===
+[[ItemEnchants|https://github.com/alkarinv/BattleArena/wiki/Item-Enchant-List]]
+
 === How do you change the number of players in a match ===
 Check out the Config setup help [[Configsetup#wiki-Changing_the_number_of_teams]]
 
