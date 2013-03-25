@@ -1,5 +1,8 @@
 = Permission nodes
 
+== Leaving ==
+perm: '''arena.leave'''
+
 == Joining ==
 perm: '''arena.&lt;event>.join'''
 
