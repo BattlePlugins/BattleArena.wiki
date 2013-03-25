@@ -273,3 +273,9 @@ During the match many different transitions can happen
 
 = Valid Options =
 See the [[Options]] page
+
+= Valid Item Enchants =
+[[ItemEnchants|https://github.com/alkarinv/BattleArena/wiki/Item-Enchant-List]]
+
+= Valid Potion effects = 
+[[PotionEffect|https://github.com/alkarinv/BattleArena/wiki/Potion-Effect-List]]
