@@ -69,10 +69,25 @@ skirmish:
 * Additionally, using '''alwaysWoolTeams''' will force everyone to receive a wool head even if teams are 1v1.
 === Changing the number of teams ===
 * add the option '''nTeams:''' with the amount of teams to the base match/event type config
-Example:
+==== Example 1 ====
+only 2 teams will play
 <pre>
 skirmish:
     nTeams: 2
+</pre>
+
+==== Example 2 ====
+Allow 3 teams or up to 5 teams play
+<pre>
+skirmish:
+    nTeams: 3-5
+</pre>
+
+==== Example 3 ====
+allow 2 or more teams to play
+<pre>
+skirmish:
+    nTeams: 2+
 </pre>
 
 === Changing the number of players on each team ===
@@ -89,6 +104,13 @@ Example to set 2 through 5 players per team:
 <pre>
 skirmish:
     teamSize: 2-5
+</pre>
+
+==== Example 3 ====
+Allow any number of players to join a team
+<pre>
+skirmish:
+    teamSize: 1+
 </pre>
 
 == Match & Event Options ==
