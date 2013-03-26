@@ -15,7 +15,8 @@ Options that are valid preReqs:
 * money=&lt;money> : Charge money for players to join this type of match/event.
 * sameWorld : Players will need to be in the same world as the arena to join
 * withinDistance=&lt;x> : make players be within x blocks of the arena in order to join (based off of the arena spawnpoints)
-* levelRange=&lt;range> : Only allow players that have the specified levels to join.  Example levelRange:10+ <- only allow players that have 10 or more levels to join (Works with Heroes classes)
+* levelRange=&lt;range> : Only allow players that have the specified levels to join.  
+** Examples. levelRange:10+ <- only allow players that have 10 or more levels to join (Works with Heroes classes).  levelRange: 2-5 <- only allow players from levels 2 through 5 to join
 
 === Example ===
 An example that will save/restore a players inventory, charge them 10 money, and only allows players to join between levels 2 and 10.
