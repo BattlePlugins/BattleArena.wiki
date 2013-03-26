@@ -78,6 +78,12 @@ valid options for all stages (excluding preReqs)
 * storeExperience/restoreExperience: store/restore Experience 
 * storeItems/restoreItems : store/restore 
 * storeAll/restoreAll : store/restore experience, items, health, hunger, magic, gamemode
+* flightOff : set the players flight off
+* flightOn : set the players flight on
+* flightSpeed=&lt;float> : set the players flight speed
+
+== onDeath or onJoin Options ==
+* randomSpawn: Spawn the player at a random spawn location
 
 == onDeath Options ==
 valid options for onDeath.  You can also use any of the Normal options, but the following are special to onDeath only(or just very useful).
