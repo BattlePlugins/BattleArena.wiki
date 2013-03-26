@@ -27,6 +27,10 @@ There is a section in the config.yml that shows how to set up messages to the se
 [[Configsetup#wiki-Message_Options]]
 
 == Config Questions ==
+=== I want to change how many people can play! ===
+You change these by changing the options nTeams (number of teams), and teamSize (how many players per team, 1 for solo). Here are some examples
+[[Number of Teams and Team Sizes|https://github.com/alkarinv/BattleArena/wiki/Configsetup#wiki-Changing_the_number_of_teams]]
+
 === Where is the list of item enchants!!!!?? ===
 [[ItemEnchants|https://github.com/alkarinv/BattleArena/wiki/Item-Enchant-List]]
 
