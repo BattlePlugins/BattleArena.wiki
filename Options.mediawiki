@@ -82,8 +82,8 @@ valid options for all stages (excluding preReqs)
 * flightOn : set the players flight on
 * flightSpeed=&lt;float> : set the players flight speed
 
-== onDeath or onJoin Options ==
-* randomSpawn: Spawn the player at a random spawn location
+== onDeath or Normal Options ==
+* randomSpawn: Spawn the player at a random spawn location.  You should place this inside of onDeath or wherever you teleport a player inside. 'teleportIn'
 
 == onDeath Options ==
 valid options for onDeath.  You can also use any of the Normal options, but the following are special to onDeath only(or just very useful).
