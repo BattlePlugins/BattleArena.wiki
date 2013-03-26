@@ -195,6 +195,23 @@ For example.  Lets say alkarin_v is entering the arena, and the command is "- pl
             - console deop player
 </pre>
 
+
+=== Changing how a match is won (victoryCondition) ===
+Add a configuration section '''victoryCondition''' to the match/event. 
+
+Current Valid victoryConditions
+* lastManStanding
+* highestKills
+* nDeaths (To be changed to nLives)
+* timeLimit (Nobody will ever win)
+* noTeamsLeft (All teams are dead)
+
+Example:
+<pre>
+battleground:
+    victoryCondition: highestKills
+</pre>
+
 == Joining Options ==
 === Limit arena joining to same world ===
 Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
@@ -216,6 +233,15 @@ battleground:
         options: [withinDistance=30] # limit joining to players within 30 blocks of the arena 
 </pre>
 
+=== Allow Players to join at any time ===
+Add the config option '''alwaysJoin''' to the onJoin: section.
+
+Example:
+<pre>
+battleground:
+    onJoin:
+        options: [alwaysJoin]
+</pre>
 
 === Adding a price to join ===
 * add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
@@ -225,22 +251,6 @@ Example:
         options: [money=100]
 </pre>
 
-
-=== Changing how a match is won (victoryCondition) ===
-Add a configuration section '''victoryCondition''' to the match/event. 
-
-Current Valid victoryConditions
-* lastManStanding
-* highestKills
-* nDeaths (To be changed to nLives)
-* timeLimit (Nobody will ever win)
-* noTeamsLeft (All teams are dead)
-
-Example:
-<pre>
-battleground:
-    victoryCondition: highestKills
-</pre>
 
 = classes.yml =
 === Setting up classes ===
