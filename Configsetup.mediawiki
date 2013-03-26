@@ -195,7 +195,7 @@ For example.  Lets say alkarin_v is entering the arena, and the command is "- pl
             - console deop player
 </pre>
 
-==== Joining Options ====
+== Joining Options ==
 === Limit arena joining to same world ===
 Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
 
