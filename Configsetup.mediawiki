@@ -100,13 +100,6 @@ skirmish:
     matchTime: 240 ## <- match will now last 240 seconds
 </pre>
 
-=== Adding a price to join ===
-* add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
-Example:
-<pre>
-    preReqs:
-        options: [money=100]
-</pre>
 
 === Giving money for winning/losing ===
 * add the option '''money=&lt;amount>''' into the '''winner:''' config section.  Create the section '''winner:''' if it doesn't exist.
@@ -202,26 +195,6 @@ For example.  Lets say alkarin_v is entering the arena, and the command is "- pl
             - console deop player
 </pre>
 
-=== Limit arena joining to same world ===
-Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
-
-Example:
-<pre>
-battleground:
-    preReqs:
-        options: [sameWorld]
-</pre>
-
-=== Limit arena joining to within a certain distance of an arena ===
-Add the config option '''withinDistance=&lt;distance>''' to the preReqs: section (add it if it doesn't exit). Distance is based off of distance to spawn points.
-
-Example:
-<pre>
-battleground:
-    preReqs:
-        options: [withinDistance=30] # limit joining to players within 30 blocks of the arena 
-</pre>
-
 === Changing how a match is won (victoryCondition) ===
 Add a configuration section '''victoryCondition''' to the match/event. 
 
@@ -245,6 +218,37 @@ See [[ClassSetup]]
 = Stages and Transitions =
 
 All stages and transitions can have '''any''' of the 'options'.
+
+
+==== Joining Options ===
+=== Limit arena joining to same world ===
+Add the config option '''sameWorld''' to the preReqs: section (add it if it doesn't exit)
+
+Example:
+<pre>
+battleground:
+    preReqs:
+        options: [sameWorld]
+</pre>
+
+=== Limit arena joining to within a certain distance of an arena ===
+Add the config option '''withinDistance=&lt;distance>''' to the preReqs: section (add it if it doesn't exit). Distance is based off of distance to spawn points.
+
+Example:
+<pre>
+battleground:
+    preReqs:
+        options: [withinDistance=30] # limit joining to players within 30 blocks of the arena 
+</pre>
+
+
+=== Adding a price to join ===
+* add the option '''money=&lt;amount>''' into the '''preReqs:''' config section.  Create the section '''preReqs:''' if it doesn't exist.
+Example:
+<pre>
+    preReqs:
+        options: [money=100]
+</pre>
 
 === Match Stages ===
 A match is composed of different stages.
