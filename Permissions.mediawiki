@@ -1,4 +1,4 @@
-= Permission nodes
+Permission nodes
 
 == Leaving ==
 perm: '''arena.leave'''
@@ -34,6 +34,12 @@ Examples:
 * '''arena.paintball.join''' : for paintball
 * '''arena.spleef.join''' : for spleef
 * '''arena.ctf.join''' : for ArenaCTF (Capture the Flag)
+
+== Team Permissions ==
+If you want players to be able to create their own teams, for example to always play with a certain friend.
+The players will need the following permissions.
+* '''arena.team.create'''
+* '''arena.team.join'''
 
 == Admins ==
 Permission to create,delete, etc.  You can either be '''op''' or have the following
