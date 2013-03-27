@@ -25,8 +25,8 @@ Example
 == Dueling ==
 * '''arena.duel.&lt;type>'''
 Examples:
-* '''/arena.duel.skirmish''' 
-* '''/arena.duel.spleef''' 
+* '''arena.duel.skirmish''' 
+* '''arena.duel.spleef''' 
 
 === Permissions for Other Plugins using BattleArena ===
 It's the same as above only substitute the name of the new type
