@@ -1,6 +1,6 @@
 These are the steps that will lead you through creating your first arena.  These steps will lead you through making one for the match type '''arena''', but you can also use it to create arenas for different types, like battleground(bg).
 
-To make an arena you must, 1) Choose a name that you want your arena to be called, 2) Create it and set up at least one spawn point (though you will probably want 2)
+To make an arena you must, 1) Choose a name that you want your arena to be called, 2) Create it and set up at least one spawn point (though you will probably want 2).  3) Make sure people have [[permissions|https://github.com/alkarinv/BattleArena/wiki/Permissions]].
 
 == Creating your first Arena ==
 # Stand at the location where you want the arena to be, first spawn location
@@ -10,6 +10,7 @@ To make an arena you must, 1) Choose a name that you want your arena to be calle
 # Give your players the correct permission to join an arena. permission is '''arena.arena.join'''
 # type '''/arena join'''
 # have some one else type '''/arena join'''
+
 
 After this you will both be entered into the arena match where the last man standing wins.
 
