@@ -45,7 +45,7 @@ perm: '''arena.admin'''
 == (Default) If you don't have a permissions plugin ==
 You can use this as a starting point for your server. Copy this 
 
-http://pastebin.com/DVZiERpj
+[[Example permissions.yml|https://gist.github.com/alkarinv/5250523]]
 
 and put it into your servers permission.yml.  Then change as you want later.
 
