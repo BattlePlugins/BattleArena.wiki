@@ -28,7 +28,11 @@ Examples:
 * '''arena.duel.skirmish''' 
 * '''arena.duel.spleef''' 
 
-=== Permissions for Other Plugins using BattleArena ===
+=== Exempting players from being challenged to a duel ===
+If you don't want to be challenged add the following permission to the player/group
+* '''arena.duel.exempt'''
+
+== Permissions for Other Plugins using BattleArena ==
 It's the same as above only substitute the name of the new type
 Examples:
 * '''arena.paintball.join''' : for paintball
