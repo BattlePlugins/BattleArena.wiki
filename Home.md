@@ -52,6 +52,10 @@ By default the competitions that do this are the FreeForAll, Deathmatch, and Tou
 ### Admin Commands
 [[Admin Commands|AdminCommands]]
 
+## Language Support
+Here are some messages.yml that have been translated for different languages.  Simply take the one you want and replace the messages.yml file with the translated version.  (Make sure you rename it to messages.yml!).
+[[messages.yml for different languages|https://github.com/alkarinv/BattleArena/tree/master/languages]]
+
 ## Frequently Asked Question 
 
 [[FAQ|FAQ]]
