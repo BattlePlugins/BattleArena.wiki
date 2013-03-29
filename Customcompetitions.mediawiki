@@ -21,7 +21,6 @@ configVersion: 2.0
 SuperPaintball:
     enabled: true
     database: SuperPaintball # or delete if you dont want wins/losses/top, needs BattleTracker
-    arenaType: SuperPaintball
     arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
     rated: true # if database is enabled
     prefix: "&f[SuperPaintball]&e"
@@ -46,6 +45,61 @@ SuperPaintball:
         options: []
     onStart: ## Starting
         options: [teleportIn, pvpOn]
+    onSpawn: ## what happens when a player spawns
+        options: [giveItems, hunger=20, health=20]
+        items: 
+            - snowball: 128
+    onDeath: ## what happens when a player dies
+        options: []
+    onComplete: ## what happens when things end
+        options: [teleportOut, clearInventory]
+    winner: ## what to give the winner
+        options: [health=20, hunger=20]
+    losers: ## what to give the losers
+        options: []
+</pre>
+
+The important lines are switching over places that have Paintball to SuperPaintball and adding the two lines, arenaType and arenaClass.
+
+arenaType specifies what type of arenas this new competition will use. If you specify spleef, it would use spleef arenas, if you specify battleground, it will use battleground arenas.  Normally you will want to set this to whatever your custom competition is, in this case "SuperPaintball".
+
+arenaClass specifies what properties this competition will have. Paintball has the property of increasing snowball damage, so we want to use this.  so we want to set "arenaClass: Paintball"
+
+== Example 2==
+Recreating the old event(JoinPhase) paintball, EPaintball
+
+# Copy the [[ArenaPaintball/PaintballConfig.yml|https://github.com/alkarinv/ArenaPaintball/blob/master/PaintballConfig.yml]] and make a new config file called ArenaPaintball/EPaintballConfig.yml
+# Now open up EPaintballConfig.yml and edit it to look like the following
+<pre>
+configVersion: 2.0
+
+SuperPaintball:
+    enabled: true
+    database: epb # or delete if you dont want wins/losses/top, needs BattleTracker
+    arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
+    rated: true # if database is enabled
+    prefix: "&5[EPaintball]&e"
+    joinType: JoinPhase
+    victoryCondition: LastManStanding
+    nTeams: 2+
+    teamSize: 1
+    cmd: spb #what they will have to type to join in this case /spb join
+    ### You can delete any stages/transitions that have no options
+    ### for a list of options see wiki
+    defaults:
+        options: []
+    preReqs: ## Prerequisites for joining
+        options: []
+    onEnter:
+        options: [storeAll]
+    onLeave:
+        options: [restoreAll]
+    onJoin:  ## when they join the match
+        options: []
+    onPreStart: ## x seconds before onStart
+        options: [teleportIn, pvpOff]
+    onStart: ## Starting
+        options: [pvpOn]
     onSpawn: ## what happens when a player spawns
         options: [giveItems, hunger=20, health=20]
         items: 
