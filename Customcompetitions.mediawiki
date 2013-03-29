@@ -73,7 +73,7 @@ Recreating the old event(JoinPhase) paintball, EPaintball
 <pre>
 configVersion: 2.0
 
-SuperPaintball:
+EPaintball:
     enabled: true
     database: epb # or delete if you dont want wins/losses/top, needs BattleTracker
     arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
