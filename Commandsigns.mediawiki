@@ -4,11 +4,18 @@ You can create signs for Joining and Leaving competitions.  To do it you simply 
 === Example 1 ===
 To make a sign to join spleef.  The word "spleef" goes on the first line, the word "join" goes on the second line
 <pre>
+skirmish
+join
+</pre>
+
+=== Example 2 ===
+To make a sign to join spleef.  The word "spleef" goes on the first line, the word "join" goes on the second line
+<pre>
 spleef
 join
 </pre>
 
-
+= Creating signs to Leave =
 === Example 1 ===
 To make a sign to leave a battleground.  The word "bg" goes on the first line, the word "leave" goes on the second line. We can write out the word battleground, but its long, so instead lets use it's command '''bg'''
 <pre>
