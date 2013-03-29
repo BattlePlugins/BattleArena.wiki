@@ -9,6 +9,15 @@ Or if you are changing the config of one of the plugins that uses BattleArena(li
 Spleef Example:
 * '''/spleef reload'''
 
+== Victory Conditions ==
+Victory Conditions are the conditions under which a match will end. Currently these are the valid victory conditions
+* LastManStanding: Match will end when there is only one team left (or player if teamSize: 1)
+* nLives: Every player has a set number of lives. Match ends when only one team is left (or player if teamSize: 1)
+** nLives needs a line below it with the line '    nLives: &lt;number or lives>', '    nlives: 3' as an example
+* InfiniteLives: teams have infinite lives
+* TimeLimit: Only use a time limit, or when not enough teams remain
+* HighestKills: Players have infinite lives and the team with the highest kills wins
+
 == Scheduled Event Options ==
 === Running events after a restart ===
 There is a config option called '''onServerStart: []'''.  If you want to start running scheduled events continuously add the option '''startContinuous''', if you just want to start the next event, put '''startNext'''.
