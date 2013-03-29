@@ -23,5 +23,7 @@ Follow the same steps as before, but use a different arena name.  for this one l
 
 Once this is done, you will now have two Arenas.  One named "myArena" and one named "icy".  Players will cycle through these two arenas. You can continue adding more arenas as long as they have a different name.
 
+== Other Useful Options ==
+[[Joining through signs|https://github.com/alkarinv/BattleArena/wiki/Commandsigns]]
 == Return to Index ==
 [[Home]]
