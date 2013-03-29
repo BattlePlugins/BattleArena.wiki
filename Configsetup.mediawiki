@@ -124,11 +124,17 @@ skirmish:
 
 == Match & Event Options ==
 === Changing the length of a match ===
-* add the option '''matchTime: &lt;x>''' to specify how long you want the match to last ( add this option if it doesn't exist)
-Example:
+* add the option '''matchTime: &lt;x>''' to specify how long you want the match to last ( add this option if it doesn't exist).  set to -1 if you want it to run forever until someone wins
+==== Example ====
 <pre>
 skirmish:
     matchTime: 240 ## <- match will now last 240 seconds
+</pre>
+
+==== Infinite Time Example ====
+<pre>
+skirmish:
+    matchTime: -1 ## <- match will now last until someone wins
 </pre>
 
 
