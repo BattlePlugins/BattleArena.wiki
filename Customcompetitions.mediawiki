@@ -73,45 +73,46 @@ Recreating the old event(JoinPhase) paintball, EPaintball
 <pre>
 configVersion: 2.0
 
+## This should be places in the plugin directory
+## for more help configuring see the wiki
+## https://github.com/alkarinv/BattleArena/wiki
+## Change this file to customize your event
+
 EPaintball:
     enabled: true
-    database: epb # or delete if you dont want wins/losses/top, needs BattleTracker
-    arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
-    rated: true # if database is enabled
-    prefix: "&5[EPaintball]&e"
+    command: epb
+    type: ePaintball
+    database: ePaintball # or delete if you dont want wins/losses/top, needs BattleTracker
+    prefix: "&a[ePaintball]&e"
     joinType: JoinPhase
     victoryCondition: LastManStanding
     nTeams: 2+
     teamSize: 1
-    cmd: spb #what they will have to type to join in this case /spb join
-    ### You can delete any stages/transitions that have no options
-    ### for a list of options see wiki
-    defaults:
-        options: []
-    preReqs: ## Prerequisites for joining
+    matchTime: 300
+    preReqs:
         options: []
     onEnter:
         options: [storeAll]
     onLeave:
         options: [restoreAll]
-    onJoin:  ## when they join the match
-        options: []
-    onPreStart: ## x seconds before onStart
-        options: [teleportIn, pvpOff]
-    onStart: ## Starting
+    onJoin:
+        options: [teleportIn, woolTeams, pvpOff]
+    onPrestart:
+        options: [pvpOff]
+    onStart:
         options: [pvpOn]
-    onSpawn: ## what happens when a player spawns
-        options: [giveItems, hunger=20, health=20]
-        items: 
-            - snowball: 128
-    onDeath: ## what happens when a player dies
-        options: []
-    onComplete: ## what happens when things end
-        options: [teleportOut, clearInventory]
-    winner: ## what to give the winner
+    onComplete:
+        options: [teleportOut]
+    onDeath:
+        options: [randomRespawn, clearInventory]
+    onSpawn:
+        options: [enchants, giveItems, health=20, hunger=20, deEnchant, invulnerable=2]
+        items:
+            - snow_ball: 128
+    winner:
         options: [health=20, hunger=20]
-    losers: ## what to give the losers
-        options: []
+    losers:
+        options: [health=20, hunger=20]
 </pre>
 
 The important lines are switching over places that have Paintball to SuperPaintball and adding the two lines, arenaType and arenaClass.
