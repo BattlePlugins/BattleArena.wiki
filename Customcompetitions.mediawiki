@@ -81,7 +81,7 @@ configVersion: 2.0
 EPaintball:
     enabled: true
     command: epb
-    type: ePaintball
+    arenaClass: Paintball ## needs to be Paintball, (giving this match the abilities of a normal paintball)
     database: ePaintball # or delete if you dont want wins/losses/top, needs BattleTracker
     prefix: "&a[ePaintball]&e"
     joinType: JoinPhase
