@@ -120,6 +120,7 @@ SuperCrusher:  ### This should be exactly the same as the name you registered
 </pre>
 
 == Maven Repository ==
+For people using Maven you can add this to your pom.xml to include BattleArena.
 <pre>
   <repositories>
   ... 
