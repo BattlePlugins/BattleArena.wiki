@@ -118,8 +118,9 @@ SuperCrusher:  ### This should be exactly the same as the name you registered
     losers: ## what to give the losers
         options: []
 </pre>
-
-== Maven Repository ==
+= JavaDocs =
+[[JavaDocs|http://battleplugins.com/battlearena/]]
+= Maven Repository =
 For people using Maven you can add this to your pom.xml to include BattleArena.
 <pre>
   <repositories>
