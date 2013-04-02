@@ -118,3 +118,26 @@ SuperCrusher:  ### This should be exactly the same as the name you registered
     losers: ## what to give the losers
         options: []
 </pre>
+
+== Maven Repository ==
+<pre>
+  <repositories>
+  ... 
+    <repository>
+      <id>battleplugins-net</id>
+      <name>BattlePlugins</name>
+      <url>http://battleplugins.com/maven</url>
+    </repository>
+  ...
+  </repositories>
+
+  <dependencies>
+  ...
+    <dependency>
+      <groupId>mc.alk</groupId>
+      <artifactId>BattleArena</artifactId>
+      <version>3.8.3.4</version>
+    </dependency>
+  ...
+  </dependencies> 
+</pre>
