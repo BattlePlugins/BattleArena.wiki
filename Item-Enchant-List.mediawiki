@@ -4,7 +4,7 @@ Valid formats are
 * &lt;name>:&lt;power>
 
 === Example ===
-* '- diamond_sword sharp:3 fire:2 1' ( give 1 diamond sword with sharpness 3 and fire 2)
+* '''- diamond_sword sharp:3 fire:2 1''' ( give 1 diamond sword with sharpness 3 and fire 2)
 
 == Enchant Table ==
 
