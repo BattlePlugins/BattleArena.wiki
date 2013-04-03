@@ -1,0 +1,1 @@
+# The Wiki has moved to [[http://battleplugins.com/w/index.php/BattleArena | new location]]
