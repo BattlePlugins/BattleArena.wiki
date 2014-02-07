@@ -4,16 +4,16 @@ Permission nodes
 perm: '''arena.leave'''
 
 == Joining ==
-perm: '''arena.&lt;event>.join'''
+perm: '''arena.join.&lt;game>'''
 
 examples:
-* '''arena.arena.join'''
-* '''arena.skirmish.join'''
-* '''arena.colosseum.join'''
-* '''arena.battleground.join'''
-* '''arena.tourney.join'''
-* '''arena.freeforall.join'''
-* '''arena.deathmatch.join'''
+* '''arena.join.arena'''
+* '''arena.join.skirmish'''
+* '''arena.join.colosseum'''
+* '''arena.join.battleground'''
+* '''arena.join.tourney'''
+* '''arena.join.freeforall'''
+* '''arena.join.deathmatch'''
 
 == Class Signs ==
 * '''arena.class.use.&lt;classname>'''
@@ -23,7 +23,7 @@ Example
 * '''arena.class.use.gladiator'''
 
 == Dueling ==
-* '''arena.duel.&lt;type>'''
+* '''arena.duel.&lt;game>'''
 Examples:
 * '''arena.duel.skirmish''' 
 * '''arena.duel.spleef''' 
@@ -35,9 +35,9 @@ If you don't want to be challenged add the following permission to the player/gr
 == Permissions for Other Plugins using BattleArena ==
 It's the same as above only substitute the name of the new type
 Examples:
-* '''arena.paintball.join''' : for paintball
-* '''arena.spleef.join''' : for spleef
-* '''arena.ctf.join''' : for ArenaCTF (Capture the Flag)
+* '''arena.join.paintball''' : for paintball
+* '''arena.join.spleef''' : for spleef
+* '''arena.join.capturetheflag''' : for ArenaCTF (Capture the Flag)
 
 == Team Permissions ==
 If you want players to be able to create their own teams, for example to always play with a certain friend.
