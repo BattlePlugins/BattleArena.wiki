@@ -1,4 +1,3 @@
-# Battle Arenas Wiki
 = 1 Basic Arena Creation Tutorial =
 
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
