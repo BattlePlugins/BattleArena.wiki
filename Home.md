@@ -1,2 +1,4 @@
-## The Wiki has moved
-[new location](http://wiki.battleplugins.com/w/index.php/BattleArena) 
+For all Wiki inquiries and information, please check out: [BattleWiki](http://wiki.battleplugins.org)
+
+
+-Thank You!
