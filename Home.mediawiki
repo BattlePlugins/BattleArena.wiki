@@ -1,32 +1,31 @@
+# Battle Arenas Wiki
 = 1 Basic Arena Creation Tutorial =
 
-[[Tutorial|Creating your first arena]] : Shows how to set up your first arena, for the "arena" match type.
+[[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
 
-[[Creating-arenas-for-other-Match-types-and-Events|Creating arenas for other competitions]] : Creating other arenas.
+[[Creating arenas for other competitions|Creating arenas for other Match types and Events]] : Creating other arenas.
 
-= 2 Setup =
+= 2 Setup ==
 
 == 2.1 Permissions setup ==
 
-[[Permissions|Setting up Permissions]] 
+[[Setting up Permissions|Permissions]] 
 
 == 2.2 Changing the game configs ==
 
-[[Configsetup|Setting up the Config.yml]] 
-
-[[Config.yml|Config.yml]]
+[[Setting up the Config.yml|ConfigSetup]] 
 
 == 2.3 Class setup ==
 
-[[Classsetup|Class Setup]]
+[[Class Setup|ClassSetup]]
 
 == 2.4 Adding signs to join ==
 
-[[Commandsigns|Command Signs]]
+[[Command Signs|CommandSigns]]
 
 = 3 What are the different Competitions =
 
-[[What-are-the-different-types|What are the different types]]
+[[What are the different types|What are the different types]]
 
 = 4 Dueling other players/teams =
 
@@ -39,58 +38,52 @@ Unlike a queue that can be joined at any time, and will be started whenever enou
 When they are opened they are announced to the server, and then will start after a given amount of time for everyone that has joined. 
 By default the competitions that do this are the FreeForAll, Deathmatch, and Tournament.
 
-[[Start_JoinPase_Events|Starting a Join Phase]] : FreeForAll and Deathmatches
+[[Starting a Join Phase|Events]] : FreeForAll and Deathmatches
+
+[[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
 
 [[Scheduling Events|Scheduling Events]] : How to schedule games that have a join phase to be run continuously.
 
 = 6 Tournaments =
 
-[[Tournaments|Starting a Tournament Event]] : Tournaments can be run on any match type.
-
 = 7 Playing as teams =
-
-[[Teams|Creating & managing teams]]
 
 = 8 Changing individual arenas =
 
 == 8.1 Adding wait rooms ==
 
-[[Adding-wait-rooms|Wait room tutorial]]
+[[Wait room tutorial|Adding wait Rooms]]
 
 == 8.2 Adding chest/block regeneration and mob spawn ==
 
-[[Spawningmobsanditems|Spawning mobs/items]]
+[[Spawning mobs/items|SpawningMobsAndItems]]
 
 == 8.3 Adding WorldGuard regions ==
 
-[[Worldguardregions|Adding WorldGuard Regions]]
+[[Adding WorldGuard Regions|WorldGuardRegions]]
 
 = 9 Creating custom game types =
 
-[[Customcompetitions|Custom Competitions]]
+[[Custom Competitions |CustomCompetitions]]
 
 = 10 Commands =
 
 == 10.1 Player Commands ==
 
-[[PlayerCommands|Player Commands]]
+[[Player Commands|PlayerCommands]]
 
 == 10.2 Admin Commands ==
 
-[[Admincommands|Admin Commands]]
+[[Admin Commands|AdminCommands]]
 
 = 11 Language support =
 
 Here are some messages.yml that have been translated for different languages.  Simply take the one you want and replace the messages.yml file with the translated version.  
 (Make sure you rename it to messages.yml!).
 
-[https://github.com/alkarinv/BattleArena/tree/master/languages messages.yml] for different languages
+[[messages.yml for different languages|https://github.com/alkarinv/BattleArena/tree/master/languages]]
 
 == 11.1 Currently translated ==
-
-* [https://github.com/alkarinv/BattleArena/tree/master/languages Espanol] 
-* [https://github.com/alkarinv/BattleArena/tree/master/languages Dutch] 
-* [https://github.com/alkarinv/BattleArena/tree/master/languages Italiano] 
 
 = 12 Frequently Asked Questions =
 
@@ -98,25 +91,25 @@ Here are some messages.yml that have been translated for different languages.  S
 
 = 13 Developers =
 
-* [[API|API]] 
-* [[Plugin_Tutorial|Tutorial]] Creating your first plugin 
-* Javadoc 
-* [[CustomCommandExecutors|Custom Command Executors]]
+- [[API|API]]
+- Tutorial: Creating your first plugin
+- Javadoc
+- Custom Command Executors
 
 = 14 Info concerning upgrading from previous versions =
 
-* 3.7.9 to 3.8+
+- 3.7.9 to 3.8+
 
 = 15 Extension Games =
 
-* ArenaCTF 
-* ArenaSpleef 
-* ArenaPaintball 
-* ArenaParkour 
-* ArenaOneInTheChamber 
-* [https://github.com/Europia79/Demolition BombArena] 
-* ControlArena 
-* ConquestArena 
-* DominationArena 
-* [https://github.com/Europia79/Extraction HostageArena] 
+- ArenaCTF
+- ArenaSpleef
+- ArenaPaintball
+- ArenaParkour
+- ArenaOneInTheChamber
+- BombArena
+- ControlArena
+- ConquestArena
+- DominationArena
+- HostageArena
 
