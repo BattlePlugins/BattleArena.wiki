@@ -1,4 +1,4 @@
-# Battle Arenas Wiki
+[[http://wiki.battleplugins.org|http://wiki.battleplugins.org]]
 = 1 Basic Arena Creation Tutorial =
 
 [[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
