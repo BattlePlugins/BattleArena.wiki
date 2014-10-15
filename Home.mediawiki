@@ -91,10 +91,10 @@ Here are some messages.yml that have been translated for different languages.  S
 
 = 13 Developers =
 
-- [[API|API]]
-- Tutorial: Creating your first plugin
-- Javadoc
-- Custom Command Executors
+* [[API|API]]
+* Tutorial: Creating your first plugin
+* Javadoc
+* Custom Command Executors
 
 = 14 Info concerning upgrading from previous versions =
 
