@@ -15,6 +15,14 @@ spleef
 join
 </pre>
 
+=== Example 3 ===
+To make a sign to join CTF in a certain arena/team.  The word "ctf" goes on the first line, the word "join" goes on the second line and on the third line goes the arena name and/or the color of the team.
+<pre>
+ctf
+join
+CastleWars Red
+</pre>
+
 = Creating signs to Leave =
 === Example 1 ===
 To make a sign to leave a battleground.  The word "bg" goes on the first line, the word "leave" goes on the second line. We can write out the word battleground, but its long, so instead lets use it's command '''bg'''
