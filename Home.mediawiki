@@ -1,23 +1,23 @@
 [[http://wiki.battleplugins.org|http://wiki.battleplugins.org]]
 = 1 Basic Arena Creation Tutorial =
 
-[[Creating your first arena|Tutorial]] : Shows how to set up your first arena, for the "arena" match type.
+[[Tutorial|Creating your first arena]] : Shows how to set up your first arena, for the "arena" match type.
 
-[[Creating arenas for other competitions|Creating arenas for other Match types and Events]] : Creating other arenas.
+[[Creating arenas for other Match types and Events|Creating arenas for other competitions]] : Creating other arenas.
 
 = 2 Setup ==
 
 == 2.1 Permissions setup ==
 
-[[Setting up Permissions|Permissions]] 
+[[Permissions|Setting up Permissions]] 
 
 == 2.2 Changing the game configs ==
 
-[[Setting up the Config.yml|ConfigSetup]] 
+[[Configsetup|Setting up the Config.yml]] 
 
 == 2.3 Class setup ==
 
-[[Class Setup|ClassSetup]]
+[[Classsetup|Class Setup]]
 
 == 2.4 Adding signs to join ==
 
@@ -38,9 +38,9 @@ Unlike a queue that can be joined at any time, and will be started whenever enou
 When they are opened they are announced to the server, and then will start after a given amount of time for everyone that has joined. 
 By default the competitions that do this are the FreeForAll, Deathmatch, and Tournament.
 
-[[Starting a Join Phase|Events]] : FreeForAll and Deathmatches
+[[Events|Starting a Join Phase]] : FreeForAll and Deathmatches
 
-[[Starting a Tournament Event|Tourneys]] : Tournaments can be run on any match type.
+[[Tourneys|Starting a Tournament Event]] : Tournaments can be run on any match type.
 
 [[Scheduling Events|Scheduling Events]] : How to schedule games that have a join phase to be run continuously.
 
@@ -52,29 +52,29 @@ By default the competitions that do this are the FreeForAll, Deathmatch, and Tou
 
 == 8.1 Adding wait rooms ==
 
-[[Wait room tutorial|Adding wait Rooms]]
+[[Adding wait Rooms|Wait room tutorial]]
 
 == 8.2 Adding chest/block regeneration and mob spawn ==
 
-[[Spawning mobs/items|SpawningMobsAndItems]]
+[[SpawningMobsAndItems|Spawning mobs/items]]
 
 == 8.3 Adding WorldGuard regions ==
 
-[[Adding WorldGuard Regions|WorldGuardRegions]]
+[[WorldGuardRegions|Adding WorldGuard Regions]]
 
 = 9 Creating custom game types =
 
-[[Custom Competitions |CustomCompetitions]]
+[[CustomCompetitions|Custom Competitions]]
 
 = 10 Commands =
 
 == 10.1 Player Commands ==
 
-[[Player Commands|PlayerCommands]]
+[[PlayerCommands|Player Commands]]
 
 == 10.2 Admin Commands ==
 
-[[Admin Commands|AdminCommands]]
+[[AdminCommands|Admin Commands]]
 
 = 11 Language support =
 
