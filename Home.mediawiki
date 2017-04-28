@@ -21,7 +21,7 @@
 
 == 2.4 Adding signs to join ==
 
-[[Command Signs|CommandSigns]]
+[[Command Signs| Commandsigns]]
 
 = 3 What are the different Competitions =
 
